@@ -52,7 +52,7 @@ export default function InvitationPage() {
       </div>
 
       {/* INVITATION CONTENT */}
-      <div className="relative z-10 w-full pt-[67%]">
+      <div className="relative z-10 w-full pt-0">
 
         <Ayat />
 
