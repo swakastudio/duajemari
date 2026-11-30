@@ -4,11 +4,9 @@
 export default function BrideGroom() {
   return (
     <section className="relative w-full px-5 py-16 mt-8 overflow-hidden">
-
       <div className="max-w-xl mx-auto">
-
         {/* GLASS CARD */}
-        <div className="
+        <div className={`
           relative z-10
           text-center
           px-7 py-12 md:px-10 md:py-16
@@ -17,16 +15,15 @@ export default function BrideGroom() {
           backdrop-blur-xl
           border border-white/60
           shadow-[0_20px_70px_rgba(80,50,70,0.12)]
-        ">
-
+        `}>
           {/* TITLE */}
-          <h2 className="
+          <h2 className={`
             rg-fade-up
             font-ltsip
             text-[25px] md:text-[38px]
             tracking-[0.12em]
             text-[#661321]
-          ">
+          `}>
             MEMPELAI
           </h2>
 
@@ -37,55 +34,53 @@ export default function BrideGroom() {
           </div>
 
           {/* INTRODUCTION */}
-          <p className="
+          <p className={`
             rg-fade-up rg-delay-1
             text-[12px] md:text-[15px]
             leading-[2.2]
             tracking-[0.02em]
             text-[#51464A]
             font-light
-          ">
+          `}>
             Tanpa mengurangi rasa hormat, kami mengundang
             Bapak/Ibu/Saudara/i untuk menghadiri
             acara pernikahan kami.
           </p>
 
-          {/* ================= GROOM ================= */}
-
+          {/* GROOM */}
           <div className="mt-12">
-
             <img
               src="/rizky-gresya/mempelai-pria.png"
               alt="Rizky Prayogi Pribadi"
-              className="
+              className={`
                 rg-fade-up
                 mx-auto
                 w-[230px] md:w-[270px]
                 h-auto
                 object-contain
                 animate-photoFloat
-              "
+              `}
             />
 
-            <h3 className="
+            <h3 className={`
               rg-fade-up rg-delay-2
               font-royalti
               text-[30px] md:text-[38px]
               leading-[1.2]
               text-[#661321]
               mt-5
-            ">
+            `}>
               Rizky Prayogi Pribadi
             </h3>
 
-            <p className="
+            <p className={`
               rg-fade-up rg-delay-3
               text-[12px] md:text-[14px]
               leading-[2.1]
               text-[#51464A]
               font-light
               mt-4
-            ">
+            `}>
               Putra dari
               <br />
               Bapak Suparlan
@@ -97,7 +92,7 @@ export default function BrideGroom() {
               href="https://instagram.com/rizkyprayogip"
               target="_blank"
               rel="noreferrer"
-              className="
+              className={`
                 rg-fade-up rg-delay-4
                 mt-5 inline-flex items-center gap-2
                 px-4 py-2
@@ -107,63 +102,56 @@ export default function BrideGroom() {
                 text-[#661321]
                 text-[11px]
                 transition hover:scale-105
-              "
+              `}
             >
               <span>◎</span>
               @rizkyprayogip
             </a>
-
           </div>
 
           {/* SEPARATOR */}
           <div className="flex items-center justify-center gap-5 my-14">
             <span className="w-14 h-[1px] bg-[#B67A7D]/60" />
-            <span className="
-              font-royalti
-              text-[48px]
-              text-[#B67A7D]
-            ">
+            <span className="font-royalti text-[48px] text-[#B67A7D]">
               &
             </span>
             <span className="w-14 h-[1px] bg-[#B67A7D]/60" />
           </div>
 
-          {/* ================= BRIDE ================= */}
-
+          {/* BRIDE */}
           <div>
-
             <img
               src="/rizky-gresya/mempelai-wanita.png"
               alt="Gresya Erly Yudiawati"
-              className="
+              className={`
                 rg-fade-up
                 mx-auto
                 w-[230px] md:w-[270px]
                 h-auto
                 object-contain
                 animate-photoFloat
-              "
+              `}
             />
 
-            <h3 className="
+            <h3 className={`
               rg-fade-up rg-delay-2
               font-royalti
               text-[30px] md:text-[38px]
               leading-[1.2]
               text-[#661321]
               mt-5
-            ">
+            `}>
               Gresya Erly Yudiawati
             </h3>
 
-            <p className="
+            <p className={`
               rg-fade-up rg-delay-3
               text-[12px] md:text-[14px]
               leading-[2.1]
               text-[#51464A]
               font-light
               mt-4
-            ">
+            `}>
               Putri dari
               <br />
               Bapak Edy Wahyudi
@@ -175,7 +163,7 @@ export default function BrideGroom() {
               href="https://instagram.com/gresyaerly_"
               target="_blank"
               rel="noreferrer"
-              className="
+              className={`
                 rg-fade-up rg-delay-4
                 mt-5 inline-flex items-center gap-2
                 px-4 py-2
@@ -185,14 +173,12 @@ export default function BrideGroom() {
                 text-[#661321]
                 text-[11px]
                 transition hover:scale-105
-              "
+              `}
             >
               <span>◎</span>
               @gresyaerly_
             </a>
-
           </div>
-
         </div>
       </div>
 
@@ -219,7 +205,6 @@ export default function BrideGroom() {
         .rg-delay-3 { animation-delay: 0.6s; }
         .rg-delay-4 { animation-delay: 0.8s; }
       `}</style>
-
     </section>
   )
 }
