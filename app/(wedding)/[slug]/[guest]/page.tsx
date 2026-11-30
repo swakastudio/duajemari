@@ -17,7 +17,9 @@ export async function generateMetadata({
 }: PageProps): Promise<Metadata> {
   const { slug, guest } = await params
 
-  const guestName = guest.replace(/\+/g, " ")
+  const guestName = decodeURIComponent(
+  guest.replace(/\+/g, " ")
+)
 
   const title = "Rizky & Gresya | Wedding Invitation"
 
@@ -34,7 +36,7 @@ export async function generateMetadata({
       title,
       description,
       type: "website",
-      url: `https://www.duajemari.com/${slug}/${encodeURIComponent(guest)}`,
+     url: `https://www.duajemari.com/${slug}/${encodeURIComponent(guestName)}`,
       images: [
         {
           url: image,
