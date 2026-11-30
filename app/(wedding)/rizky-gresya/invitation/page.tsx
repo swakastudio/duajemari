@@ -7,7 +7,7 @@ import BrideGroom from "../components/BrideGroom"
 import MenghitungHari from "../components/MenghitungHari"
 
 export default function InvitationPage() {
-  const backgroundRef = useRef<HTMLImageElement>(null)
+  const backgroundRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
     let frame = 0
@@ -20,7 +20,7 @@ export default function InvitationPage() {
 
         if (backgroundRef.current) {
           backgroundRef.current.style.transform =
-            `translate3d(0, ${scrollY * 0.18}px, 0)`
+            `translate3d(0, ${scrollY * 0.12}px, 0)`
         }
 
         frame = 0
@@ -38,18 +38,24 @@ export default function InvitationPage() {
   }, [])
 
   return (
-    <main className="relative w-full overflow-x-hidden bg-[#B39BC9]">
+    <main className="relative w-full overflow-x-hidden bg-[#F4EFEA]">
 
       {/* BACKGROUND PARALLAX */}
-      <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        <img
-          ref={backgroundRef}
-          src="/rizky-gresya/rg-invitation-bg.jpg"
-          alt=""
-          className="block w-full h-auto will-change-transform"
-        />
+      <div className="absolute inset-0 pointer-events-none overflow-hidden">
 
-        <div className="absolute inset-0 bg-white/65" />
+        <div
+          ref={backgroundRef}
+          className="absolute inset-0 will-change-transform"
+        >
+          <img
+            src="/rizky-gresya/rg-invitation-bg.jpg"
+            alt=""
+            className="w-full h-full object-cover object-top"
+          />
+
+          <div className="absolute inset-0 bg-white/65" />
+        </div>
+
       </div>
 
       {/* INVITATION CONTENT */}
