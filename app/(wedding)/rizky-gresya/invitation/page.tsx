@@ -6,7 +6,6 @@ import Ayat from "../components/Ayat"
 export default function InvitationPage() {
   return (
     <main className="relative w-full overflow-x-hidden bg-[#B39BC9]">
-
       <div className="relative w-full">
 
         {/* BACKGROUND */}
@@ -19,15 +18,14 @@ export default function InvitationPage() {
         {/* SOFT WHITE OVERLAY */}
         <div className="absolute inset-0 bg-white/65 pointer-events-none" />
 
-        {/* KONTEN UNDANGAN */}
+        {/* INVITATION CONTENT */}
         <div className="absolute inset-0">
-          <div className="absolute top-[48%] left-0 w-full">
+          <div className="absolute top-[55%] left-0 w-full">
             <Ayat />
           </div>
         </div>
 
       </div>
-
     </main>
   )
 }
