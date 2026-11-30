@@ -110,11 +110,13 @@ setTimeout(() => setShowFlower(true), 8300),
 
 </div>
 
-{/* FULL SCREEN FLOWER DECORATION */}
+
+{/* BOTTOM FLOWER DECORATION */}
 <div
   className={`
-    absolute inset-0 w-full h-full
+    absolute bottom-0 left-0 w-full
     z-[5] pointer-events-none
+    flex items-end justify-center
     transition-all duration-[2000ms] ease-out
     ${
       showFlower
@@ -124,11 +126,12 @@ setTimeout(() => setShowFlower(true), 8300),
   `}
 >
   <img
-    src="/rizky-gresya/1080%20Cover%20Flower%20(2).gif"
+    src="/rizky-gresya/1080-x-720-Flower_1.gif"
     alt=""
-    className="w-full h-full object-cover object-center"
+    className="block w-full h-auto max-h-[55vh] object-contain object-bottom"
   />
 </div>
+
 
       {/* SOFT OVERLAY */}
       <div className="absolute inset-0 bg-gradient-to-b from-[#443450]/10 via-[#443450]/5 to-[#49334F]/45" />
