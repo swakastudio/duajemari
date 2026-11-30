@@ -5,8 +5,29 @@ import Ayat from "../components/Ayat"
 
 export default function InvitationPage() {
   return (
-    <main className="min-h-screen overflow-x-hidden">
-      <Ayat />
+    <main className="relative w-full overflow-x-hidden bg-[#B39BC9]">
+
+      <div className="relative w-full">
+
+        {/* BACKGROUND */}
+        <img
+          src="/rizky-gresya/rg-invitation-bg.jpg"
+          alt=""
+          className="block w-full h-auto"
+        />
+
+        {/* SOFT WHITE OVERLAY */}
+        <div className="absolute inset-0 bg-white/65 pointer-events-none" />
+
+        {/* KONTEN UNDANGAN */}
+        <div className="absolute inset-0">
+          <div className="absolute top-[48%] left-0 w-full">
+            <Ayat />
+          </div>
+        </div>
+
+      </div>
+
     </main>
   )
 }
