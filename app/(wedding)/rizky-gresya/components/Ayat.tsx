@@ -3,8 +3,18 @@
 
 export default function Ayat() {
   return (
-    <section className="w-full bg-transparent">
-      <div className="max-w-2xl mx-auto px-6 pt-2 pb-12 text-center">
+    <section className="relative w-full bg-transparent px-5 pt-5 pb-12">
+      <div className="
+        relative
+        max-w-2xl mx-auto
+        px-7 py-10 md:px-14 md:py-14
+        text-center
+        rounded-[32px]
+        bg-[#F4EFEA]/85
+        backdrop-blur-2xl
+        border border-white/80
+        shadow-[0_20px_60px_rgba(70,35,55,0.16)]
+      ">
 
         {/* LABEL */}
         <p className="rg-fade-up text-[10px] md:text-[12px] tracking-[0.35em] text-[#697551] mb-8">
