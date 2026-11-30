@@ -7,6 +7,7 @@ import BrideGroom from "../components/BrideGroom"
 export default function InvitationPage() {
   return (
     <main className="relative w-full overflow-x-hidden bg-[#B39BC9]">
+
       <div className="relative w-full">
 
         {/* BACKGROUND */}
@@ -16,17 +17,20 @@ export default function InvitationPage() {
           className="block w-full h-auto"
         />
 
-        {/* SOFT WHITE OVERLAY */}
+        {/* BACKGROUND SOFTENING */}
         <div className="absolute inset-0 bg-white/65 pointer-events-none" />
 
-        <div className="absolute inset-0">
-  <div className="absolute top-[55%] left-0 w-full">
-    <Ayat />
-    <BrideGroom />
-  </div>
-</div>
+        {/* INVITATION CONTENT */}
+        <div className="absolute top-[67%] left-0 w-full">
+
+          <Ayat />
+
+          <BrideGroom />
+
+        </div>
 
       </div>
+
     </main>
   )
 }
