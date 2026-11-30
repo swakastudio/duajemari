@@ -19,13 +19,12 @@ export default function InvitationPage() {
         {/* SOFT WHITE OVERLAY */}
         <div className="absolute inset-0 bg-white/65 pointer-events-none" />
 
-        {/* INVITATION CONTENT */}
         <div className="absolute inset-0">
-          <div className="absolute top-[55%] left-0 w-full">
-            <Ayat />
+  <div className="absolute top-[55%] left-0 w-full">
+    <Ayat />
     <BrideGroom />
-          </div>
-        </div>
+  </div>
+</div>
 
       </div>
     </main>
