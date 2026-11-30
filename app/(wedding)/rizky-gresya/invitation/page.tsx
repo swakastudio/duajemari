@@ -5,6 +5,7 @@ import { useEffect, useRef } from "react"
 import Ayat from "../components/Ayat"
 import BrideGroom from "../components/BrideGroom"
 import MenghitungHari from "../components/MenghitungHari"
+import HariBahagia from "../components/HariBahagia"
 
 export default function InvitationPage() {
   const backgroundRef = useRef<HTMLDivElement>(null)
@@ -66,6 +67,8 @@ export default function InvitationPage() {
         <BrideGroom />
 
         <MenghitungHari />
+
+        <HariBahagia />
 
       </div>
 
