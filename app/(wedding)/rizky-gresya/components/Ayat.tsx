@@ -3,18 +3,9 @@
 
 export default function Ayat() {
   return (
-    <section className="relative w-full bg-transparent px-5 pt-5 pb-12">
-      <div className={`
-        relative
-        max-w-2xl mx-auto
-        px-7 py-10 md:px-14 md:py-14
-        text-center
-        rounded-[32px]
-        bg-[#F4EFEA]/85
-        backdrop-blur-2xl
-        border border-white/80
-        shadow-[0_20px_60px_rgba(70,35,55,0.16)]
-      `}>
+    <section className="relative w-full bg-[#F4EFEA] px-6 py-20 md:py-28 overflow-hidden">
+
+      <div className="max-w-2xl mx-auto text-center">
 
         {/* LABEL */}
         <p className="rg-fade-up text-[10px] md:text-[12px] tracking-[0.35em] text-[#697551] mb-8">
@@ -35,12 +26,12 @@ export default function Ayat() {
           diri sendiri.
         </p>
 
-        {/* SOURCE */}
+        {/* SUMBER AYAT */}
         <p className="rg-fade-up rg-delay-3 mt-10 text-[10px] md:text-[12px] tracking-[0.35em] text-[#697551]">
           1 KORINTUS 13:4–5
         </p>
 
-        {/* ORNAMENT */}
+        {/* ORNAMEN */}
         <div className="rg-fade-up rg-delay-4 flex items-center justify-center gap-4 mt-8">
           <span className="w-12 h-[1px] bg-[#B67A7D]/70" />
           <span className="text-[#B67A7D] text-lg">✦</span>
@@ -71,6 +62,7 @@ export default function Ayat() {
         .rg-delay-3 { animation-delay: 0.6s; }
         .rg-delay-4 { animation-delay: 0.8s; }
       `}</style>
+
     </section>
   )
 }
