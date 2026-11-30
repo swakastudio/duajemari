@@ -135,7 +135,7 @@ export default function MenghitungHari() {
 
         {/* DATE */}
         <p className="fade-up fade-delay-6 mt-8 text-[10px] md:text-[12px] tracking-[0.3em] text-[#697551]">
-          12 DESEMBER 2026 · 16.00 WIB
+          12 DESEMBER 2026
         </p>
 
         {/* ORNAMENT */}
