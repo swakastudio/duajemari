@@ -3,226 +3,222 @@
 
 export default function BrideGroom() {
   return (
-    <section className="fade-up relative px-6 py-20 overflow-hidden mt-16">
+    <section className="relative w-full px-5 py-16 mt-8 overflow-hidden">
 
-      {/* ================= FLOWER ORNAMENTS ================= */}
+      <div className="max-w-xl mx-auto">
 
-      <img
-        src="/rizky-gresya/flower-left-bridegroom.gif"
-        alt="Flower left"
-        className="fade-up fade-delay-8 absolute left-0 top-[950px] w-[180px] pointer-events-none z-30"
-      />
+        {/* GLASS CARD */}
+        <div className="
+          relative z-10
+          text-center
+          px-7 py-12 md:px-10 md:py-16
+          rounded-[36px]
+          bg-white/45
+          backdrop-blur-xl
+          border border-white/60
+          shadow-[0_20px_70px_rgba(80,50,70,0.12)]
+        ">
 
-      <img
-        src="/rizky-gresya/flower-right-bridegroom.gif"
-        alt="Flower right"
-        className="fade-up fade-delay-9 absolute right-0 top-[950px] w-[180px] pointer-events-none z-30"
-      />
-
-      <img
-        src="/rizky-gresya/flower-bottom-bridegroom.gif"
-        alt="Flower bottom"
-        className="fade-up fade-delay-16 absolute left-1/2 -translate-x-1/2 bottom-[60px] w-full pointer-events-none z-30"
-      />
-
-      <div className="max-w-xl mx-auto relative z-10">
-
-        {/* ================= GLASS CARD ================= */}
-
-        <div
-          className="
-            relative z-20
-            max-w-xl mx-auto
-            text-center
-            px-10 py-16
-            rounded-[36px]
-            bg-white/40
-            backdrop-blur-xl
-            border border-white/55
-            shadow-[0_20px_70px_rgba(0,0,0,0.12)]
-          "
-        >
-
-          {/* ================= TITLE ================= */}
-
-          <h2
-            className="
-              fade-up fade-delay-1
-              font-ltsip
-              text-[24px] md:text-[40px]
-              tracking-[0.08em]
-              text-[#641522]
-            "
-          >
+          {/* TITLE */}
+          <h2 className="
+            rg-fade-up
+            font-ltsip
+            text-[25px] md:text-[38px]
+            tracking-[0.12em]
+            text-[#661321]
+          ">
             MEMPELAI
           </h2>
 
-          {/* SHINY DIVIDER */}
-
-          <div className="relative w-36 h-[2px] mx-auto mt-6 mb-10 overflow-hidden">
-
-            <div className="absolute inset-0 bg-gradient-to-r from-transparent via-[#B77A7D] to-transparent opacity-70"></div>
-
-            <div className="absolute inset-0 animate-dividerShine bg-gradient-to-r from-transparent via-white to-transparent opacity-90"></div>
-
+          {/* DIVIDER */}
+          <div className="relative w-32 h-[2px] mx-auto mt-6 mb-9 overflow-hidden">
+            <div className="absolute inset-0 bg-gradient-to-r from-transparent via-[#B67A7D] to-transparent" />
+            <div className="absolute inset-0 animate-dividerShine bg-gradient-to-r from-transparent via-white to-transparent" />
           </div>
 
-          {/* ================= INTRODUCTION ================= */}
-
-          <p
-            className="
-              fade-up fade-delay-2
-              text-[12px] md:text-[16px]
-              leading-[2.25]
-              tracking-[0.02em]
-              text-[#51464A]
-              font-light
-            "
-          >
-            Salam Sejahtera Dalam Kasih Tuhan.
-            <br />
-            Dengan penuh sukacita dan rasa syukur,
-            kami mengundang Bapak/Ibu/Saudara/i
-            untuk menghadiri pernikahan kami.
+          {/* INTRODUCTION */}
+          <p className="
+            rg-fade-up rg-delay-1
+            text-[12px] md:text-[15px]
+            leading-[2.2]
+            tracking-[0.02em]
+            text-[#51464A]
+            font-light
+          ">
+            Tanpa mengurangi rasa hormat, kami mengundang
+            Bapak/Ibu/Saudara/i untuk menghadiri
+            acara pernikahan kami.
           </p>
 
+          {/* ================= GROOM ================= */}
 
-          {/* ================================================== */}
-          {/* ================= THE GROOM ====================== */}
-          {/* ================================================== */}
-
-          <div className="mt-16">
-
-            <p className="fade-up fade-delay-3 text-[10px] tracking-[0.3em] text-[#68744F] mb-5">
-              THE GROOM
-            </p>
+          <div className="mt-12">
 
             <img
-              src="/rizky-gresya/photo-groom.png"
+              src="/rizky-gresya/mempelai-pria.png"
               alt="Rizky Prayogi Pribadi"
               className="
-                fade-up fade-delay-4
-                mx-auto w-[220px]
+                rg-fade-up
+                mx-auto
+                w-[230px] md:w-[270px]
+                h-auto
+                object-contain
                 animate-photoFloat
               "
             />
 
-            <h3
-              className="
-                fade-up fade-delay-5
-                font-royalti
-                text-[35px]
-                text-[#641522]
-                mt-5
-                leading-[1.2]
-              "
-            >
+            <h3 className="
+              rg-fade-up rg-delay-2
+              font-royalti
+              text-[30px] md:text-[38px]
+              leading-[1.2]
+              text-[#661321]
+              mt-5
+            ">
               Rizky Prayogi Pribadi
             </h3>
 
-            <p
-              className="
-                fade-up fade-delay-6
-                text-[12px] md:text-[16px]
-                leading-[2.25]
-                tracking-[0.02em]
-                text-[#51464A]
-                font-light
-                mt-5
-              "
-            >
-              Putra Kedua dari
+            <p className="
+              rg-fade-up rg-delay-3
+              text-[12px] md:text-[14px]
+              leading-[2.1]
+              text-[#51464A]
+              font-light
+              mt-4
+            ">
+              Putra dari
               <br />
               Bapak Suparlan
               <br />
-              &amp; Almh. Ibu Suharti
+              & Ibu Suharti (Almarhumah)
             </p>
 
+            <a
+              href="https://instagram.com/rizkyprayogip"
+              target="_blank"
+              rel="noreferrer"
+              className="
+                rg-fade-up rg-delay-4
+                mt-5 inline-flex items-center gap-2
+                px-4 py-2
+                rounded-full
+                border border-[#B67A7D]/50
+                bg-white/60
+                text-[#661321]
+                text-[11px]
+                transition hover:scale-105
+              "
+            >
+              <span>◎</span>
+              @rizkyprayogip
+            </a>
+
           </div>
 
-
-          {/* ================= ORNAMENT ================= */}
-
-          <div className="flex justify-center my-16">
-
-            <img
-              src="/rizky-gresya/tanda-pisah.svg"
-              alt="Divider"
-              className="fade-up fade-delay-10 w-[28px] opacity-80"
-            />
-
+          {/* SEPARATOR */}
+          <div className="flex items-center justify-center gap-5 my-14">
+            <span className="w-14 h-[1px] bg-[#B67A7D]/60" />
+            <span className="
+              font-royalti
+              text-[48px]
+              text-[#B67A7D]
+            ">
+              &
+            </span>
+            <span className="w-14 h-[1px] bg-[#B67A7D]/60" />
           </div>
 
-
-          {/* ================================================== */}
-          {/* ================= THE BRIDE ====================== */}
-          {/* ================================================== */}
+          {/* ================= BRIDE ================= */}
 
           <div>
 
-            <p className="fade-up fade-delay-11 text-[10px] tracking-[0.3em] text-[#68744F] mb-5">
-              THE BRIDE
-            </p>
-
             <img
-              src="/rizky-gresya/photo-bride.png"
+              src="/rizky-gresya/mempelai-wanita.png"
               alt="Gresya Erly Yudiawati"
               className="
-                fade-up fade-delay-12
-                mx-auto w-[220px]
-                animate-photoFloat delay-float
+                rg-fade-up
+                mx-auto
+                w-[230px] md:w-[270px]
+                h-auto
+                object-contain
+                animate-photoFloat
               "
             />
 
-            <h3
-              className="
-                fade-up fade-delay-13
-                font-royalti
-                text-[35px]
-                text-[#641522]
-                mt-5
-                leading-[1.2]
-              "
-            >
+            <h3 className="
+              rg-fade-up rg-delay-2
+              font-royalti
+              text-[30px] md:text-[38px]
+              leading-[1.2]
+              text-[#661321]
+              mt-5
+            ">
               Gresya Erly Yudiawati
             </h3>
 
-            <p
-              className="
-                fade-up fade-delay-14
-                text-[12px] md:text-[16px]
-                leading-[2.25]
-                tracking-[0.02em]
-                text-[#51464A]
-                font-light
-                mt-5
-              "
-            >
-              Putri Ketiga dari
+            <p className="
+              rg-fade-up rg-delay-3
+              text-[12px] md:text-[14px]
+              leading-[2.1]
+              text-[#51464A]
+              font-light
+              mt-4
+            ">
+              Putri dari
               <br />
               Bapak Edy Wahyudi
               <br />
-              &amp; Ibu Indah Pancawati
+              & Ibu Indah Pancawati
             </p>
 
-          </div>
-
-
-          {/* ================= CLOSING ================= */}
-
-          <div className="mt-14 pt-8 border-t border-[#B77A7D]/30">
-
-            <p className="fade-up fade-delay-15 text-[12px] md:text-sm italic leading-[2] text-[#68744F]">
-              Two hearts, one promise,
-              <br />
-              united in God's grace.
-            </p>
+            <a
+              href="https://instagram.com/gresyaerly_"
+              target="_blank"
+              rel="noreferrer"
+              className="
+                rg-fade-up rg-delay-4
+                mt-5 inline-flex items-center gap-2
+                px-4 py-2
+                rounded-full
+                border border-[#B67A7D]/50
+                bg-white/60
+                text-[#661321]
+                text-[11px]
+                transition hover:scale-105
+              "
+            >
+              <span>◎</span>
+              @gresyaerly_
+            </a>
 
           </div>
 
         </div>
-
       </div>
+
+      {/* FADE UP ANIMATION */}
+      <style jsx>{`
+        @keyframes rgFadeUp {
+          from {
+            opacity: 0;
+            transform: translateY(28px);
+          }
+          to {
+            opacity: 1;
+            transform: translateY(0);
+          }
+        }
+
+        .rg-fade-up {
+          opacity: 0;
+          animation: rgFadeUp 1s ease-out forwards;
+        }
+
+        .rg-delay-1 { animation-delay: 0.2s; }
+        .rg-delay-2 { animation-delay: 0.4s; }
+        .rg-delay-3 { animation-delay: 0.6s; }
+        .rg-delay-4 { animation-delay: 0.8s; }
+      `}</style>
 
     </section>
   )
