@@ -4,14 +4,14 @@
 import { useEffect, useRef, useState } from "react"
 
 const images = [
-  "/rizky-gresya/gallery%20(1).jpg",
-  "/rizky-gresya/gallery%20(2).jpg",
-  "/rizky-gresya/gallery%20(3).jpg",
-  "/rizky-gresya/gallery%20(4).jpg",
-  "/rizky-gresya/gallery%20(5).jpg",
-  "/rizky-gresya/gallery%20(6).jpg",
-  "/rizky-gresya/gallery%20(7).jpg",
-  "/rizky-gresya/gallery%20(8).jpg",
+  "/rizky-gresya/gallery%20(1).jpeg",
+  "/rizky-gresya/gallery%20(2).jpeg",
+  "/rizky-gresya/gallery%20(3).jpeg",
+  "/rizky-gresya/gallery%20(4).jpeg",
+  "/rizky-gresya/gallery%20(5).jpeg",
+  "/rizky-gresya/gallery%20(6).jpeg",
+  "/rizky-gresya/gallery%20(7).jpeg",
+  "/rizky-gresya/gallery%20(8).jpeg",
 ]
 
 export default function Galeri() {
