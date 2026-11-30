@@ -8,6 +8,7 @@ import MenghitungHari from "../components/MenghitungHari"
 import HariBahagia from "../components/HariBahagia"
 import Galeri from "../components/Galeri"
 import WeddingEnvelope from "../components/WeddingEnvelope"
+import GuestWish from "../components/GuestWish"
 
 export default function InvitationPage() {
   const backgroundRef = useRef<HTMLDivElement>(null)
@@ -75,6 +76,8 @@ export default function InvitationPage() {
         <Galeri />
 
         <WeddingEnvelope />
+
+        <GuestWish slug="rizky-gresya" />
 
       </div>
 
