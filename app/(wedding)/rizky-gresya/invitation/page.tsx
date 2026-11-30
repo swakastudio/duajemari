@@ -2,6 +2,7 @@
 "use client"
 
 import Ayat from "../components/Ayat"
+import BrideGroom from "../components/BrideGroom"
 
 export default function InvitationPage() {
   return (
@@ -22,6 +23,7 @@ export default function InvitationPage() {
         <div className="absolute inset-0">
           <div className="absolute top-[55%] left-0 w-full">
             <Ayat />
+    <BrideGroom />
           </div>
         </div>
 
