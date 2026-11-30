@@ -4,7 +4,7 @@
 export default function Ayat() {
   return (
     <section className="w-full bg-transparent">
-      <div className="max-w-2xl mx-auto px-6 pt-8 pb-16 text-center">
+      <div className="max-w-2xl mx-auto px-6 pt-2 pb-12 text-center">
 
         {/* LABEL */}
         <p className="rg-fade-up text-[10px] md:text-[12px] tracking-[0.35em] text-[#697551] mb-8">
