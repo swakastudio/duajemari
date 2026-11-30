@@ -135,12 +135,12 @@ setTimeout(() => setShowFlower(true), 8300),
 
       
 {/* SOFT OVERLAY */}
-<div className="absolute inset-0 z-[6] bg-gradient-to-b from-[#443450]/10 via-[#443450]/5 to-[#49334F]/45" />
+<div className="absolute inset-0 z-[3] bg-gradient-to-b from-[#443450]/10 via-[#443450]/5 to-[#49334F]/45" />
 
 {/* FLOWER PARTICLE VIDEO */}
 <div className="absolute inset-0 z-[8] pointer-events-none overflow-hidden">
   <video
-    src="/rizky-gresya/flower-fly-alpha.webm"
+    src="/rizky-gresya/flower-fly-alpha-2.webm"
     autoPlay
     muted
     loop
