@@ -44,7 +44,7 @@ export default function Closing() {
           <div className="relative">
 
             <img
-              src="/rizky-gresya/gallery%20(8).jpg"
+              src="/rizky-gresya/gallery%20(8).jpeg"
               alt="Rizky dan Gresya"
               loading="lazy"
               className="w-[170px] h-[220px] md:w-[200px] md:h-[260px] object-cover object-center rounded-[24px] border border-white/80 shadow-[0_15px_40px_rgba(70,35,55,0.15)]"
@@ -57,9 +57,11 @@ export default function Closing() {
         {/* CLOSING TEXT */}
         <p className="closing-reveal closing-delay-1 text-[12px] md:text-[14px] leading-[2.2] tracking-[0.02em] text-[#51464A] font-light max-w-xl mx-auto">
 
-          Merupakan suatu kehormatan dan kebahagiaan bagi kami
-          apabila Bapak/Ibu/Saudara/i berkenan hadir
-          untuk memberikan doa restu dalam hari istimewa kami.
+          Berawal dari pertemuan sederhana di media sosial, dua hati dengan keyakinan yang berbeda dipertemukan
+          tanpa pernah direncanakan. Perjalanan cinta kami tidak selalu mudah, penuh perbedaan, perjuangan, dan doa.
+          Hingga akhirnya, cinta membawa kami pada satu pilihan dan keyakinan yang sama. Kini,
+          bukan lagi tentang dua agama yang berbeda, melainkan dua hati yang siap melangkah bersama dalam satu iman,
+          satu cinta, dan satu tujuan selamanya. ❤️
 
         </p>
 
