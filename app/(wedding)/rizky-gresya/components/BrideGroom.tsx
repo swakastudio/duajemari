@@ -111,12 +111,12 @@ export default function BrideGroom() {
 
         
 {/* SEPARATOR WITH FLOWER */}
-<div className="
+<div className={`
   relative
   flex items-center justify-center
   my-14
   min-h-[125px]
-">
+`}>
 
   {/* FLOWER LEFT - MIRRORED */}
   <img
