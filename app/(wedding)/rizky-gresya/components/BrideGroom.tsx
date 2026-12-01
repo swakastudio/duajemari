@@ -26,37 +26,6 @@ export default function BrideGroom() {
           `}>
             MEMPELAI
           </h2>
-
-          {/* FLOWER LEFT - MIRRORED */}
-<img
-  src="/rizky-gresya/flower-right.gif"
-  alt=""
-  className="
-    absolute
-    left-[-65px]
-    top-[180px]
-    w-[190px]
-    md:w-[280px]
-    scale-x-[-1]
-    pointer-events-none
-    z-20
-  "
-/>
-
-{/* FLOWER RIGHT - ORIGINAL */}
-<img
-  src="/rizky-gresya/flower-right.gif"
-  alt=""
-  className="
-    absolute
-    right-[-65px]
-    top-[180px]
-    w-[190px]
-    md:w-[280px]
-    pointer-events-none
-    z-20
-  "
-/>
           
           {/* DIVIDER */}
           <div className="relative w-32 h-[2px] mx-auto mt-6 mb-9 overflow-hidden">
@@ -140,14 +109,63 @@ export default function BrideGroom() {
             </a>
           </div>
 
-          {/* SEPARATOR */}
-          <div className="flex items-center justify-center gap-5 my-14">
-            <span className="w-14 h-[1px] bg-[#B67A7D]/60" />
-            <span className="font-royalti text-[48px] text-[#B67A7D]">
-              &
-            </span>
-            <span className="w-14 h-[1px] bg-[#B67A7D]/60" />
-          </div>
+        
+{/* SEPARATOR WITH FLOWER */}
+<div className="
+  relative
+  flex items-center justify-center
+  my-14
+  min-h-[125px]
+">
+
+  {/* FLOWER LEFT - MIRRORED */}
+  <img
+    src="/rizky-gresya/flower-right.gif"
+    alt=""
+    aria-hidden="true"
+    className="
+      absolute
+      left-0
+      top-1/2
+      -translate-y-1/2
+      w-[105px]
+      md:w-[145px]
+      scale-x-[-1]
+      pointer-events-none
+      z-0
+    "
+  />
+
+  {/* CENTER SEPARATOR */}
+  <div className="relative z-10 flex items-center justify-center gap-4">
+    <span className="w-10 md:w-14 h-[1px] bg-[#B67A7D]/60" />
+
+    <span className="font-royalti text-[48px] text-[#B67A7D]">
+      &
+    </span>
+
+    <span className="w-10 md:w-14 h-[1px] bg-[#B67A7D]/60" />
+  </div>
+
+  {/* FLOWER RIGHT - ORIGINAL */}
+  <img
+    src="/rizky-gresya/flower-right.gif"
+    alt=""
+    aria-hidden="true"
+    className="
+      absolute
+      right-0
+      top-1/2
+      -translate-y-1/2
+      w-[105px]
+      md:w-[145px]
+      pointer-events-none
+      z-0
+    "
+  />
+
+</div>
+
 
           {/* BRIDE */}
           <div>
