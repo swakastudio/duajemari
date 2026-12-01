@@ -27,6 +27,37 @@ export default function BrideGroom() {
             MEMPELAI
           </h2>
 
+          {/* FLOWER LEFT - MIRRORED */}
+<img
+  src="/rizky-gresya/flower-right.gif"
+  alt=""
+  className="
+    absolute
+    left-[-65px]
+    top-[180px]
+    w-[190px]
+    md:w-[280px]
+    scale-x-[-1]
+    pointer-events-none
+    z-20
+  "
+/>
+
+{/* FLOWER RIGHT - ORIGINAL */}
+<img
+  src="/rizky-gresya/flower-right.gif"
+  alt=""
+  className="
+    absolute
+    right-[-65px]
+    top-[180px]
+    w-[190px]
+    md:w-[280px]
+    pointer-events-none
+    z-20
+  "
+/>
+          
           {/* DIVIDER */}
           <div className="relative w-32 h-[2px] mx-auto mt-6 mb-9 overflow-hidden">
             <div className="absolute inset-0 bg-gradient-to-r from-transparent via-[#B67A7D] to-transparent" />
