@@ -5,6 +5,8 @@ import { useEffect, useRef, useState } from "react"
 
 export default function MenghitungHari() {
   const sectionRef = useRef<HTMLElement>(null)
+  const flowerRef = useRef<HTMLDivElement>(null)
+const [playFlower, setPlayFlower] = useState(false)
 
   const targetDate = new Date("2026-12-12T16:00:00+07:00").getTime()
 
@@ -82,7 +84,28 @@ export default function MenghitungHari() {
     { label: "MENIT", value: time.minutes },
     { label: "DETIK", value: time.seconds },
   ]
+// FLOWER GIF - PLAY ONCE WHEN APPROACHING
+useEffect(() => {
+  const element = flowerRef.current
+  if (!element) return
 
+  const observer = new IntersectionObserver(
+    ([entry]) => {
+      if (entry.isIntersecting) {
+        setPlayFlower(true)
+        observer.disconnect()
+      }
+    },
+    {
+      rootMargin: "0px 0px 200px 0px",
+      threshold: 0.1,
+    }
+  )
+
+  observer.observe(element)
+
+  return () => observer.disconnect()
+}, [])
   return (
     <section
       ref={sectionRef}
@@ -132,7 +155,20 @@ export default function MenghitungHari() {
           ))}
 
         </div>
-
+{/* FLOWER GIF */}
+<div
+  ref={flowerRef}
+  className="relative w-full flex justify-center items-center mt-8 pointer-events-none"
+>
+  {playFlower && (
+    <img
+      src="/rizky-gresya/flower-spin.gif"
+      alt=""
+      aria-hidden="true"
+      className="w-full max-w-[220px] md:max-w-[280px] h-auto object-contain"
+    />
+  )}
+</div>
         {/* DATE */}
         <p className="fade-up fade-delay-6 mt-8 text-[10px] md:text-[12px] tracking-[0.3em] text-[#697551]">
           12 DESEMBER 2026
