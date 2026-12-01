@@ -17,7 +17,7 @@ const events = [
     type: "RESEPSI",
     day: "Minggu",
     date: "20 Desember 2026",
-    time: "10.00 – 16.00 WIB",
+    time: "13.00 – Selesai",
     location:
       "Kediaman mempelai wanita, Ds. Dayu, Kec. Purwoasri, Kab. Kediri, RT 001 RW 002",
     maps: "https://www.google.com/maps/search/?api=1&query=Desa+Dayu+Purwoasri+Kediri",
