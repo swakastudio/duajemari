@@ -109,7 +109,6 @@ export default function BrideGroom() {
             </a>
           </div>
 
-        
 {/* SEPARATOR WITH FLOWER */}
 <div className={`
   relative
@@ -123,7 +122,7 @@ export default function BrideGroom() {
     src="/rizky-gresya/flower-right.gif"
     alt=""
     aria-hidden="true"
-    className="
+    className={`
       absolute
       left-0
       top-1/2
@@ -133,17 +132,15 @@ export default function BrideGroom() {
       scale-x-[-1]
       pointer-events-none
       z-0
-    "
+    `}
   />
 
   {/* CENTER SEPARATOR */}
   <div className="relative z-10 flex items-center justify-center gap-4">
     <span className="w-10 md:w-14 h-[1px] bg-[#B67A7D]/60" />
-
     <span className="font-royalti text-[48px] text-[#B67A7D]">
       &
     </span>
-
     <span className="w-10 md:w-14 h-[1px] bg-[#B67A7D]/60" />
   </div>
 
@@ -152,7 +149,7 @@ export default function BrideGroom() {
     src="/rizky-gresya/flower-right.gif"
     alt=""
     aria-hidden="true"
-    className="
+    className={`
       absolute
       right-0
       top-1/2
@@ -161,11 +158,10 @@ export default function BrideGroom() {
       md:w-[145px]
       pointer-events-none
       z-0
-    "
+    `}
   />
 
 </div>
-
 
           {/* BRIDE */}
           <div>
