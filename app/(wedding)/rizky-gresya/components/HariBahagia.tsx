@@ -53,7 +53,7 @@ export default function HariBahagia() {
   return (
     <section
       ref={sectionRef}
-      className="relative w-full px-5 py-16 md:py-24 overflow-hidden"
+      className="relative w-full px-5 py-16 md:py-24 overflow-visible"
     >
       <div className="relative z-10 max-w-4xl mx-auto text-center">
 
@@ -73,70 +73,78 @@ export default function HariBahagia() {
           <div className="absolute inset-0 animate-dividerShine bg-gradient-to-r from-transparent via-white to-transparent opacity-90" />
         </div>
 
-        {/* EVENT CARDS */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-7 md:gap-8">
+        {/* SINGLE EVENT CARD */}
+        <div className="fade-up fade-delay-4 relative max-w-3xl mx-auto rounded-[28px] bg-white/45 backdrop-blur-xl border border-white/75 shadow-[0_15px_45px_rgba(70,35,55,0.08)] px-6 py-9 md:px-10 md:py-12">
 
-          {events.map((event, index) => (
-            <div
-              key={event.type}
-              className={`fade-up fade-delay-${index + 4} relative rounded-[26px] bg-white/45 backdrop-blur-xl border border-white/75 shadow-[0_15px_45px_rgba(70,35,55,0.08)] px-6 py-8 md:px-8 md:py-10`}
-            >
+          <div className="grid grid-cols-1 md:grid-cols-2">
 
-              {/* ORNAMENT */}
-              <div className="flex items-center justify-center gap-3 mb-5">
-                <span className="w-9 h-[1px] bg-[#B67A7D]/70" />
-                <span className="text-[#B67A7D] text-sm">✦</span>
-                <span className="w-9 h-[1px] bg-[#B67A7D]/70" />
-              </div>
-
-              {/* EVENT TYPE */}
-              <p className="text-[10px] tracking-[0.3em] text-[#697551] mb-4">
-                {event.type}
-              </p>
-
-              {/* DAY */}
-              <h3 className="font-ltsip text-[30px] md:text-[34px] tracking-wider text-[#661321]">
-                {event.day}
-              </h3>
-
-              {/* DATE */}
-              <p className="text-[13px] md:text-[14px] text-[#51464A] mt-2">
-                {event.date}
-              </p>
-
-              {/* TIME */}
-              <p className="text-[11px] tracking-[0.08em] text-[#697551] mt-2">
-                {event.time}
-              </p>
-
-              {/* LOCATION */}
-              <div className="mt-7 mb-6">
-                <p className="text-[10px] tracking-[0.3em] text-[#697551] mb-3">
-                  LOKASI
-                </p>
-
-                <p className="text-[12px] leading-[1.9] text-[#51464A] font-light">
-                  {event.location}
-                </p>
-              </div>
-
-              {/* MAP BUTTON */}
-              <a
-                href={event.maps}
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center justify-center px-7 py-2.5 rounded-full bg-[#661321]/90 text-[#F4EFEA] border border-[#661321]/20 text-[10px] tracking-[0.25em] transition duration-300 hover:-translate-y-1 hover:shadow-lg"
+            {events.map((event, index) => (
+              <div
+                key={event.type}
+                className={`
+                  relative
+                  px-2 py-5 md:px-7 md:py-4
+                  ${index === 1 ? "border-t border-[#B67A7D]/40 md:border-t-0 md:border-l" : ""}
+                  ${index === 1 ? "border-[#B67A7D]/40" : ""}
+                `}
               >
-                LIHAT LOKASI
-              </a>
 
-            </div>
-          ))}
+                {/* ORNAMENT */}
+                <div className="flex items-center justify-center gap-3 mb-5">
+                  <span className="w-9 h-[1px] bg-[#B67A7D]/70" />
+                  <span className="text-[#B67A7D] text-sm">✦</span>
+                  <span className="w-9 h-[1px] bg-[#B67A7D]/70" />
+                </div>
 
+                {/* EVENT TYPE */}
+                <p className="text-[10px] tracking-[0.3em] text-[#697551] mb-4">
+                  {event.type}
+                </p>
+
+                {/* DAY */}
+                <h3 className="font-ltsip text-[30px] md:text-[34px] tracking-wider text-[#661321]">
+                  {event.day}
+                </h3>
+
+                {/* DATE */}
+                <p className="text-[13px] md:text-[14px] text-[#51464A] mt-2">
+                  {event.date}
+                </p>
+
+                {/* TIME */}
+                <p className="text-[11px] tracking-[0.08em] text-[#697551] mt-2">
+                  {event.time}
+                </p>
+
+                {/* LOCATION */}
+                <div className="mt-7 mb-6">
+                  <p className="text-[10px] tracking-[0.3em] text-[#697551] mb-3">
+                    LOKASI
+                  </p>
+
+                  <p className="text-[12px] leading-[1.9] text-[#51464A] font-light">
+                    {event.location}
+                  </p>
+                </div>
+
+                {/* MAP BUTTON */}
+                <a
+                  href={event.maps}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center justify-center px-7 py-2.5 rounded-full bg-[#661321]/90 text-[#F4EFEA] border border-[#661321]/20 text-[10px] tracking-[0.25em] transition duration-300 hover:-translate-y-1 hover:shadow-lg"
+                >
+                  LIHAT LOKASI
+                </a>
+
+              </div>
+            ))}
+
+          </div>
         </div>
 
         {/* CLOSING */}
-        <p className="fade-up fade-delay-6 mt-9 text-[11px] md:text-[13px] tracking-[0.04em] text-[#697551] italic">
+        <p className="fade-up fade-delay-5 mt-9 text-[11px] md:text-[13px] tracking-[0.04em] text-[#697551] italic">
           Merupakan sukacita bagi kami apabila Anda berkenan hadir
           dan memberikan doa restu.
         </p>
