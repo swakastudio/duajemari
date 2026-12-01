@@ -47,15 +47,13 @@ export default function Ayat() {
         </h2>
 
         <p className="fade-up fade-delay-3 text-[13px] md:text-[15px] leading-[1.9] tracking-[0.01em] text-[#51464A] font-light">
-          Kasih itu sabar; kasih itu murah hati.
-          Ia tidak cemburu. Ia tidak memegahkan diri
-          dan tidak sombong. Ia tidak melakukan yang
-          tidak sopan dan tidak mencari keuntungan
-          diri sendiri.
+         Demikianlah mereka bukan lagi dua, melainkan satu.
+          Karena itu, apa yang telah dipersatukan Allah,
+          tidak boleh diceraikan manusia
         </p>
 
         <p className="fade-up fade-delay-4 mt-6 text-[10px] md:text-[11px] tracking-[0.35em] text-[#697551]">
-          1 KORINTUS 13:4–5
+          MATIUS 19 : 6
         </p>
 
         <div className="fade-up fade-delay-5 flex items-center justify-center gap-4 mt-5">
