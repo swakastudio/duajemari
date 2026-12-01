@@ -65,7 +65,7 @@ export default function BrideGroom() {
             <h3 className={`
               rg-fade-up rg-delay-2
               font-royalti
-              text-[30px] md:text-[38px]
+              text-[40px] md:text-[38px]
               leading-[1.2]
               text-[#661321]
               mt-5
@@ -108,30 +108,30 @@ export default function BrideGroom() {
               @rizkyprayogip
             </a>
           </div>
-
 {/* SEPARATOR WITH FLOWER */}
 <div className={`
   relative
   flex items-center justify-center
   my-14
-  min-h-[125px]
+  min-h-[180px]
+  overflow-visible
 `}>
 
-  {/* FLOWER LEFT - MIRRORED */}
+  {/* FLOWER LEFT */}
   <img
     src="/rizky-gresya/flower-right.gif"
     alt=""
     aria-hidden="true"
     className={`
       absolute
-      left-0
+      left-[-55px]
       top-1/2
       -translate-y-1/2
-      w-[105px]
-      md:w-[145px]
+      w-[155px]
+      md:w-[200px]
       scale-x-[-1]
       pointer-events-none
-      z-0
+      z-30
     `}
   />
 
@@ -144,20 +144,20 @@ export default function BrideGroom() {
     <span className="w-10 md:w-14 h-[1px] bg-[#B67A7D]/60" />
   </div>
 
-  {/* FLOWER RIGHT - ORIGINAL */}
+  {/* FLOWER RIGHT */}
   <img
     src="/rizky-gresya/flower-right.gif"
     alt=""
     aria-hidden="true"
     className={`
       absolute
-      right-0
+      right-[-55px]
       top-1/2
       -translate-y-1/2
-      w-[105px]
-      md:w-[145px]
+      w-[155px]
+      md:w-[200px]
       pointer-events-none
-      z-0
+      z-30
     `}
   />
 
@@ -181,7 +181,7 @@ export default function BrideGroom() {
             <h3 className={`
               rg-fade-up rg-delay-2
               font-royalti
-              text-[30px] md:text-[38px]
+              text-[40px] md:text-[38px]
               leading-[1.2]
               text-[#661321]
               mt-5
