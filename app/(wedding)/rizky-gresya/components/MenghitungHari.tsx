@@ -178,13 +178,6 @@ export default function MenghitungHari() {
 
           </div>
 
-          {/* ORNAMENT */}
-          <div className="fade-up fade-delay-7 flex items-center justify-center gap-4 mt-5">
-            <span className="w-10 h-[1px] bg-[#B67A7D]/70" />
-            <span className="text-[#B67A7D] text-base">✦</span>
-            <span className="w-10 h-[1px] bg-[#B67A7D]/70" />
-          </div>
-
         </div>
       </section>
 
