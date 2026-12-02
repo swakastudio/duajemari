@@ -26,41 +26,44 @@ export default function LoveStory() {
   }, [])
 
   return (
-    <section
-      ref={sectionRef}
-      className="love-story relative w-full bg-[#F4EFEA] px-6 py-8 md:py-12"
-    >
-      <div className="max-w-lg mx-auto text-center">
+   
+<section className="relative w-full bg-[#F4EFEA] px-6 py-16">
+  <div className="mx-auto max-w-xl text-center">
 
-        <h2 className="font-ltsip text-[27px] md:text-[34px] text-[#661321] mb-6">
-          Love Story
-        </h2>
+    <h2 className="mb-10 font-serif text-[36px] tracking-[0.06em] text-[#661321]">
+      Love Story
+    </h2>
 
-        <img
-          src="/rizky-gresya/love-story.jpeg"
-          alt="Rizky dan Gresya"
-          className="w-[220px] h-[220px] md:w-[280px] md:h-[280px] mx-auto rounded-2xl object-cover shadow-lg"
-        />
+    <img
+      src="/rizky-gresya/love-story.jpg"
+      alt="Rizky dan Gresya"
+      className="mx-auto mb-10 h-[250px] w-[250px] rounded-2xl object-cover shadow-lg"
+    />
 
-        <p className="mt-7 text-[13px] md:text-[14px] leading-[2] tracking-[0.015em] text-[#51464A] font-light text-center max-w-lg mx-auto">
-  Berawal dari pertemuan sederhana di media sosial,
-  dua hati dengan keyakinan yang berbeda dipertemukan
-  tanpa pernah direncanakan.
+    <div className="mx-auto max-w-[340px] space-y-5 text-center text-[14px] font-light leading-[1.9] tracking-[0.01em] text-[#665D5B]">
 
-  Perjalanan cinta kami tidak selalu mudah, penuh
-  perbedaan, perjuangan, dan doa. Hingga akhirnya,
-  cinta membawa kami pada satu pilihan dan keyakinan
-  yang sama.
+      <p>
+        Berawal dari pertemuan sederhana di media sosial,
+        dua hati dengan keyakinan yang berbeda dipertemukan
+        tanpa pernah direncanakan.
+      </p>
 
-  Kini, bukan lagi tentang dua agama yang berbeda,
-  melainkan dua hati yang siap melangkah bersama
-  dalam satu iman, satu cinta, dan satu tujuan
-  selamanya. ❤️
-</p>
+      <p>
+        Perjalanan cinta kami tidak selalu mudah, penuh
+        perbedaan, perjuangan, dan doa. Hingga akhirnya,
+        cinta membawa kami pada satu pilihan dan keyakinan
+        yang sama.
+      </p>
 
-        <p className="font-ltsip italic text-[20px] text-[#B67A7D] mt-6">
-          Rizky & Gresya
-        </p>
+      <p>
+        Kini, bukan lagi tentang dua agama yang berbeda,
+        melainkan dua hati yang siap melangkah bersama
+        dalam satu iman, satu cinta, dan satu tujuan
+        selamanya. ❤️
+      </p>
+
+    </div>
+
 
       </div>
 
