@@ -26,7 +26,7 @@ export default function InvitationPage() {
 
         if (backgroundRef.current) {
           backgroundRef.current.style.transform =
-            `translate3d(0, ${scrollY * 0.12}px, 0)`
+            `translate3d(0, ${scrollY * 0.08}px, 0)`
         }
 
         frame = 0
@@ -53,13 +53,18 @@ export default function InvitationPage() {
           ref={backgroundRef}
           className="absolute inset-0 will-change-transform"
         >
-          <img
-            src="/rizky-gresya/rg-invitation-bg.jpg"
-            alt=""
-            className="w-full h-full object-cover object-top"
-          />
+          <div className="relative mx-auto w-full max-w-[1080px] min-h-full">
 
-          <div className="absolute inset-0 bg-white/65" />
+            <img
+              src="/rizky-gresya/rg-invitation-bg.jpg"
+              alt=""
+              className="block w-full h-auto min-h-screen object-cover object-top"
+            />
+
+            {/* BACKGROUND SOFT OVERLAY */}
+            <div className="absolute inset-0 bg-white/45" />
+
+          </div>
         </div>
 
       </div>
