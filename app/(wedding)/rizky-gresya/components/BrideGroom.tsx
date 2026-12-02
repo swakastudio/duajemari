@@ -108,6 +108,7 @@ export default function BrideGroom() {
               @rizkyprayogip
             </a>
           </div>
+          
 {/* SEPARATOR WITH FLOWER */}
 <div className={`
   relative
@@ -127,8 +128,8 @@ export default function BrideGroom() {
       left-[-55px]
       top-1/2
       -translate-y-1/2
-      w-[155px]
-      md:w-[200px]
+      w-[200px]
+      md:w-[260px]
       scale-x-[-1]
       pointer-events-none
       z-30
@@ -154,8 +155,8 @@ export default function BrideGroom() {
       right-[-55px]
       top-1/2
       -translate-y-1/2
-      w-[155px]
-      md:w-[200px]
+      w-[200px]
+      md:w-[260px]
       pointer-events-none
       z-30
     `}
