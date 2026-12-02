@@ -50,93 +50,99 @@ export default function HariBahagia() {
     return () => observer.disconnect()
   }, [])
 
- 
-return (
-  <section
-    ref={sectionRef}
-    className="relative w-full px-5 py-16 md:py-24 overflow-visible"
-  >
-    <div className="relative z-10 max-w-4xl mx-auto text-center">
+  return (
+    <section
+      ref={sectionRef}
+      className="relative w-full px-5 pt-16 pb-28 md:pt-24 md:pb-36 overflow-visible"
+    >
+      <div className="relative z-10 max-w-4xl mx-auto text-center">
 
-      {/* TITLE */}
-      <h2 className="fade-up fade-delay-2 font-ltsip text-[24px] md:text-[30px] tracking-[0.08em] text-[#661321]">
-        Hari Bahagia
-      </h2>
+        {/* TITLE */}
+        <h2 className="fade-up fade-delay-2 font-ltsip text-[24px] md:text-[30px] tracking-[0.08em] text-[#661321]">
+          Hari Bahagia
+        </h2>
 
-      {/* FLOWER DECORATION */}
-      <div className="fade-up fade-delay-3 relative w-full max-w-[340px] md:max-w-[430px] mx-auto mt-5 mb-[-15px] z-20 pointer-events-none">
-        <img
-          src="/rizky-gresya/flower-center.gif"
-          alt=""
-          className="w-full h-auto object-contain"
-        />
-      </div>
+        {/* DIVIDER */}
+        <div className="fade-up fade-delay-3 relative w-36 h-[1px] mx-auto mt-5 mb-9 overflow-hidden">
+          <div className="absolute inset-0 bg-gradient-to-r from-transparent via-[#B67A7D] to-transparent opacity-80" />
+          <div className="absolute inset-0 animate-dividerShine bg-gradient-to-r from-transparent via-white to-transparent opacity-90" />
+        </div>
 
-      {/* EVENT CARD */}
-      <div className="fade-up fade-delay-4 relative z-10 max-w-3xl mx-auto rounded-[28px] bg-white/45 backdrop-blur-xl border border-white/75 shadow-[0_15px_45px_rgba(70,35,55,0.08)] px-6 py-9 md:px-10 md:py-12">
+        {/* EVENT CARD */}
+        <div className="fade-up fade-delay-4 relative max-w-3xl mx-auto rounded-[28px] bg-white/45 backdrop-blur-xl border border-white/75 shadow-[0_15px_45px_rgba(70,35,55,0.08)] px-6 pt-9 pb-36 md:px-10 md:pt-12 md:pb-44">
 
-        <div className="grid grid-cols-1 md:grid-cols-2">
+          {/* EVENT LIST */}
+          <div className="grid grid-cols-1 md:grid-cols-2">
 
-          {events.map((event, index) => (
-            <div
-              key={event.type}
-              className={`
-                relative
-                px-2 py-7 md:px-7 md:py-4
-                ${index === 1
-                  ? "border-t border-[#B67A7D]/40 md:border-t-0 md:border-l"
-                  : ""}
-              `}
-            >
-
-              {/* EVENT TYPE */}
-              <p className="text-[10px] tracking-[0.3em] text-[#697551] mb-4">
-                {event.type}
-              </p>
-
-              {/* DAY */}
-              <h3 className="font-ltsip text-[30px] md:text-[34px] tracking-wider text-[#661321]">
-                {event.day}
-              </h3>
-
-              {/* DATE */}
-              <p className="text-[13px] md:text-[14px] text-[#51464A] mt-2">
-                {event.date}
-              </p>
-
-              {/* TIME */}
-              <p className="text-[11px] tracking-[0.08em] text-[#697551] mt-2">
-                {event.time}
-              </p>
-
-              {/* LOCATION */}
-              <div className="mt-7 mb-6">
-                <p className="text-[10px] tracking-[0.3em] text-[#697551] mb-3">
-                  LOKASI
-                </p>
-
-                <p className="text-[12px] leading-[1.9] text-[#51464A] font-light">
-                  {event.location}
-                </p>
-              </div>
-
-              {/* MAP BUTTON */}
-              <a
-                href={event.maps}
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center justify-center px-7 py-2.5 rounded-full bg-[#661321]/90 text-[#F4EFEA] border border-[#661321]/20 text-[10px] tracking-[0.25em] transition duration-300 hover:-translate-y-1 hover:shadow-lg"
+            {events.map((event, index) => (
+              <div
+                key={event.type}
+                className={`
+                  relative
+                  px-2 py-7 md:px-7 md:py-4
+                  ${index === 1
+                    ? "border-t border-[#B67A7D]/40 md:border-t-0 md:border-l"
+                    : ""}
+                `}
               >
-                LIHAT LOKASI
-              </a>
 
-            </div>
-          ))}
+                {/* EVENT TYPE */}
+                <p className="text-[10px] tracking-[0.3em] text-[#697551] mb-4">
+                  {event.type}
+                </p>
+
+                {/* DAY */}
+                <h3 className="font-ltsip text-[30px] md:text-[34px] tracking-wider text-[#661321]">
+                  {event.day}
+                </h3>
+
+                {/* DATE */}
+                <p className="text-[13px] md:text-[14px] text-[#51464A] mt-2">
+                  {event.date}
+                </p>
+
+                {/* TIME */}
+                <p className="text-[11px] tracking-[0.08em] text-[#697551] mt-2">
+                  {event.time}
+                </p>
+
+                {/* LOCATION */}
+                <div className="mt-7 mb-6">
+                  <p className="text-[10px] tracking-[0.3em] text-[#697551] mb-3">
+                    LOKASI
+                  </p>
+
+                  <p className="text-[12px] leading-[1.9] text-[#51464A] font-light">
+                    {event.location}
+                  </p>
+                </div>
+
+                {/* MAP BUTTON */}
+                <a
+                  href={event.maps}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center justify-center px-7 py-2.5 rounded-full bg-[#661321]/90 text-[#F4EFEA] border border-[#661321]/20 text-[10px] tracking-[0.25em] transition duration-300 hover:-translate-y-1 hover:shadow-lg"
+                >
+                  LIHAT LOKASI
+                </a>
+
+              </div>
+            ))}
+
+          </div>
+
+          {/* BOTTOM FLOWER GIF */}
+          <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-screen pointer-events-none z-20">
+            <img
+              src="/rizky-gresya/flower-center.gif"
+              alt=""
+              className="block w-full h-auto object-contain object-bottom"
+            />
+          </div>
 
         </div>
       </div>
-
-    </div>
-  </section>
-)
+    </section>
+  )
 }
