@@ -57,19 +57,19 @@ export default function HariBahagia() {
     >
       <div className="relative z-10 max-w-4xl mx-auto text-center">
 
-        {/* TITLE */}
-        <h2 className="fade-up fade-delay-2 font-ltsip text-[24px] md:text-[30px] tracking-[0.08em] text-[#661321]">
-          Hari Bahagia
-        </h2>
-
-        {/* DIVIDER */}
-        <div className="fade-up fade-delay-3 relative w-36 h-[1px] mx-auto mt-5 mb-9 overflow-hidden">
-          <div className="absolute inset-0 bg-gradient-to-r from-transparent via-[#B67A7D] to-transparent opacity-80" />
-          <div className="absolute inset-0 animate-dividerShine bg-gradient-to-r from-transparent via-white to-transparent opacity-90" />
-        </div>
-
         {/* EVENT CARD */}
-        <div className="fade-up fade-delay-4 relative max-w-3xl mx-auto rounded-[28px] bg-white/45 backdrop-blur-xl border border-white/75 shadow-[0_15px_45px_rgba(70,35,55,0.08)] px-6 pt-9 pb-36 md:px-10 md:pt-12 md:pb-44">
+        <div className="fade-up fade-delay-4 relative max-w-3xl mx-auto rounded-[28px] bg-white/45 backdrop-blur-xl border border-white/75 shadow-[0_15px_45px_rgba(70,35,55,0.08)] px-6 pt-10 pb-36 md:px-10 md:pt-12 md:pb-48">
+
+          {/* TITLE */}
+          <h2 className="fade-up fade-delay-2 font-ltsip text-[24px] md:text-[30px] tracking-[0.08em] text-[#661321]">
+            Hari Bahagia
+          </h2>
+
+          {/* DIVIDER */}
+          <div className="fade-up fade-delay-3 relative w-36 h-[1px] mx-auto mt-5 mb-7 overflow-hidden">
+            <div className="absolute inset-0 bg-gradient-to-r from-transparent via-[#B67A7D] to-transparent opacity-80" />
+            <div className="absolute inset-0 animate-dividerShine bg-gradient-to-r from-transparent via-white to-transparent opacity-90" />
+          </div>
 
           {/* EVENT LIST */}
           <div className="grid grid-cols-1 md:grid-cols-2">
@@ -133,7 +133,7 @@ export default function HariBahagia() {
           </div>
 
           {/* BOTTOM FLOWER GIF */}
-          <div className="absolute bottom-5 left-1/2 -translate-x-1/2 w-screen pointer-events-none z-20">
+          <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-screen pointer-events-none z-20">
             <img
               src="/rizky-gresya/flower-center.gif"
               alt=""
