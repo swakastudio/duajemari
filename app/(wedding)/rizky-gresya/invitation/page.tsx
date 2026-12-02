@@ -11,7 +11,6 @@ import Galeri from "../components/Galeri"
 import WeddingEnvelope from "../components/WeddingEnvelope"
 import GuestWish from "../components/GuestWish"
 import Closing from "../components/Closing"
-import MusicPlayer from "../components/MusicPlayer"
 
 
 export default function InvitationPage() {
@@ -58,8 +57,6 @@ export default function InvitationPage() {
         </div>
       </div>
 
-      {/* MUSIC PLAYER */}
-      <MusicPlayer />
 
     </main>
   )
