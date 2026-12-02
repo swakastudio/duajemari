@@ -55,34 +55,28 @@ export default function MusicPlayer() {
     }
   }
 
-  useEffect(() => {
-    const audio = audioRef.current
-    if (!audio) return
+useEffect(() => {
+  const audio = audioRef.current
+  if (!audio) return
 
-    const handlePlay = () => setPlaying(true)
-    const handlePause = () => setPlaying(false)
+  const handlePlay = () => setPlaying(true)
+  const handlePause = () => setPlaying(false)
 
-    // Event dari tombol Buka Undangan
-    const handleInvitationOpen = () => {
-      if (audio.paused) {
-        playMusic()
-      }
-    }
+  const handleInvitationOpen = () => {
+    playMusic()
+  }
 
-    audio.addEventListener("play", handlePlay)
-    audio.addEventListener("pause", handlePause)
+  audio.addEventListener("play", handlePlay)
+  audio.addEventListener("pause", handlePause)
+  window.addEventListener("wedding:open", handleInvitationOpen)
 
-    window.addEventListener("wedding:open", handleInvitationOpen)
-
-    return () => {
-      audio.removeEventListener("play", handlePlay)
-      audio.removeEventListener("pause", handlePause)
-
-      window.removeEventListener("wedding:open", handleInvitationOpen)
-
-      clearFade()
-    }
-  }, [])
+  return () => {
+    audio.removeEventListener("play", handlePlay)
+    audio.removeEventListener("pause", handlePause)
+    window.removeEventListener("wedding:open", handleInvitationOpen)
+    clearFade()
+  }
+}, [])
 
   return (
     <div className="fixed left-4 bottom-5 z-[100] flex flex-col items-center gap-2">
