@@ -133,12 +133,6 @@ export default function HariBahagia() {
           </div>
         </div>
 
-        {/* CLOSING */}
-        <p className="fade-up fade-delay-5 mt-9 text-[11px] md:text-[13px] tracking-[0.04em] text-[#697551] italic">
-          Merupakan sukacita bagi kami apabila Anda berkenan hadir
-          dan memberikan doa restu.
-        </p>
-
       </div>
     </section>
   )
