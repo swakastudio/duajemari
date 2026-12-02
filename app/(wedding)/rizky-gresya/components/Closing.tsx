@@ -113,7 +113,7 @@ export default function Closing() {
   </p>
 
 </div>
-  
+  </div>
 
 
 {/* DUAJEMARI BRAND - OVER FLOWERS */}
