@@ -12,7 +12,7 @@ export default function MenghitungHari() {
 
   // DURASI GIF DALAM MILIDETIK
   // Sesuaikan dengan durasi satu putaran GIF aslimu.
-  const FLOWER_DURATION = 4000
+  const FLOWER_DURATION = 7000
 
   const targetDate = new Date("2026-12-12T16:00:00+07:00").getTime()
 
@@ -139,11 +139,6 @@ export default function MenghitungHari() {
         />
 
         <div className="relative z-10 max-w-3xl mx-auto text-center">
-
-          {/* LABEL */}
-          <p className="fade-up fade-delay-1 text-[10px] tracking-[0.35em] text-[#697551] mb-5">
-            THE WEDDING DAY
-          </p>
 
           {/* TITLE */}
           <h2 className="fade-up fade-delay-2 font-ltsip text-[23px] md:text-[30px] tracking-[0.08em] text-[#661321]">
