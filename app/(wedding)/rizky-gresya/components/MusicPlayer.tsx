@@ -62,12 +62,24 @@ export default function MusicPlayer() {
     const handlePlay = () => setPlaying(true)
     const handlePause = () => setPlaying(false)
 
+    // Event dari tombol Buka Undangan
+    const handleInvitationOpen = () => {
+      if (audio.paused) {
+        playMusic()
+      }
+    }
+
     audio.addEventListener("play", handlePlay)
     audio.addEventListener("pause", handlePause)
+
+    window.addEventListener("wedding:open", handleInvitationOpen)
 
     return () => {
       audio.removeEventListener("play", handlePlay)
       audio.removeEventListener("pause", handlePause)
+
+      window.removeEventListener("wedding:open", handleInvitationOpen)
+
       clearFade()
     }
   }, [])
