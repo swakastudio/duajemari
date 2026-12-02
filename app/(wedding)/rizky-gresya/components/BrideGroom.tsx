@@ -128,8 +128,8 @@ export default function BrideGroom() {
       left-[-55px]
       top-1/2
       -translate-y-1/2
-      w-[200px]
-      md:w-[260px]
+      w-[180px]
+      md:w-[240px]
       scale-x-[-1]
       pointer-events-none
       z-30
@@ -155,8 +155,8 @@ export default function BrideGroom() {
       right-[-55px]
       top-1/2
       -translate-y-1/2
-      w-[200px]
-      md:w-[260px]
+      w-[180px]
+      md:w-[240px]
       pointer-events-none
       z-30
     `}
