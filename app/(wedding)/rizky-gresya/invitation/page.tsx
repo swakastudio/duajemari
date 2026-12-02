@@ -1,5 +1,4 @@
 
-
 "use client"
 
 import Ayat from "../components/Ayat"
@@ -12,7 +11,6 @@ import WeddingEnvelope from "../components/WeddingEnvelope"
 import GuestWish from "../components/GuestWish"
 import Closing from "../components/Closing"
 
-
 export default function InvitationPage() {
   return (
     <main className="relative w-full overflow-x-hidden bg-[#F4EFEA]">
@@ -24,25 +22,31 @@ export default function InvitationPage() {
       <div className="relative isolate w-full">
 
         {/* BACKGROUND IMAGE */}
-        <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
-          <div className="relative w-full">
-  {/* Background image */}
-  <img
-    src="/rizky-gresya/rg-invitation-bg.jpg"
-    alt=""
-    className="absolute top-0 left-0 w-full h-auto -z-10"
-  />
+        <img
+          src="/rizky-gresya/rg-invitation-bg.jpg"
+          alt=""
+          className="
+            absolute
+            top-0
+            left-0
+            z-0
+            w-full
+            h-auto
+            pointer-events-none
+          "
+        />
 
-  {/* Seluruh konten undangan */}
-  {children}
-</div>
-
-          {/* SOFT OVERLAY */}
-          <div className="absolute inset-0 bg-white/45" />
-        </div>
+        {/* SOFT OVERLAY */}
+        <div className="
+          absolute
+          inset-0
+          z-10
+          bg-white/45
+          pointer-events-none
+        " />
 
         {/* KONTEN UNDANGAN */}
-        <div className="relative z-10 w-full">
+        <div className="relative z-20 w-full">
 
           <LoveStory />
 
@@ -62,7 +66,6 @@ export default function InvitationPage() {
 
         </div>
       </div>
-
 
     </main>
   )
