@@ -94,7 +94,7 @@ export default function MusicPlayer() {
         }}
       >
         <img
-          src="/rizky-gresya/music-disc.webp"
+          src="public/firoh-arofi/music-disc.webp"
           alt="Music disc"
           className="w-full h-full object-cover"
         />
