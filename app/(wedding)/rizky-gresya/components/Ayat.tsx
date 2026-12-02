@@ -38,25 +38,28 @@ export default function Ayat() {
     >
       <div className="max-w-xl mx-auto text-center">
 
+        {/* TITLE */}
         <h2 className="fade-up fade-delay-2 font-ltsip text-2xl md:text-3xl tracking-wider text-[#661321] mb-5">
           Firman Tuhan
         </h2>
 
+        {/* VERSE */}
         <p className="fade-up fade-delay-3 text-[13px] md:text-[15px] leading-[1.9] tracking-[0.01em] text-[#51464A] font-light">
-         Demikianlah mereka bukan lagi dua, melainkan satu.
+          Demikianlah mereka bukan lagi dua, melainkan satu.
           Karena itu, apa yang telah dipersatukan Allah,
-          tidak boleh diceraikan manusia
+          tidak boleh diceraikan manusia.
         </p>
 
+        {/* VERSE REFERENCE */}
         <p className="fade-up fade-delay-4 mt-6 text-[10px] md:text-[11px] tracking-[0.35em] text-[#697551]">
           MATIUS 19 : 6
         </p>
 
-          {/* DIVIDER */}
-          className="relative w-32 h-[2px] mx-auto mt-6 mb-2 overflow-hidden"
-            <div className="absolute inset-0 bg-gradient-to-r from-transparent via-[#B67A7D] to-transparent" />
-            <div className="absolute inset-0 animate-dividerShine bg-gradient-to-r from-transparent via-white to-transparent" />
-          </div>
+        {/* DIVIDER */}
+        <div className="relative w-32 h-[2px] mx-auto mt-6 mb-2 overflow-hidden">
+          <div className="absolute inset-0 bg-gradient-to-r from-transparent via-[#B67A7D] to-transparent" />
+          <div className="absolute inset-0 animate-dividerShine bg-gradient-to-r from-transparent via-white to-transparent" />
+        </div>
 
       </div>
     </section>
