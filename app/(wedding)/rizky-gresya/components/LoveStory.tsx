@@ -39,7 +39,7 @@ export default function LoveStory() {
         <img
           src="/rizky-gresya/love-story.jpeg"
           alt="Rizky dan Gresya"
-          className="w-full rounded-2xl object-cover shadow-lg"
+          className="w-[220px] h-[220px] md:w-[280px] md:h-[280px] mx-auto rounded-2xl object-cover shadow-lg"
         />
 
         <p className="mt-7 text-[13px] md:text-[14px] leading-[2] text-[#51464A] font-light">
