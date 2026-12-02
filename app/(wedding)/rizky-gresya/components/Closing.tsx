@@ -32,38 +32,65 @@ export default function Closing() {
   return (
     <section
       ref={sectionRef}
-      className="w-full bg-[#F4EFEA] px-6 py-20 md:py-28"
+      className="relative w-full min-h-[720px] md:min-h-[850px] bg-[#F4EFEA] px-5 pt-16 pb-0 overflow-hidden flex flex-col items-center"
     >
-      <div className="max-w-xl mx-auto text-center">
 
-        {/* PHOTO */}
-        <img
-          src="/rizky-gresya/gallery%20(8).jpeg"
-          alt="Rizky dan Gresya"
-          className="fade-up w-full max-w-[300px] aspect-[4/5] mx-auto rounded-2xl object-cover shadow-lg"
-        />
+      {/* GLASS PANEL */}
+      <div className="fade-up relative z-10 w-full max-w-xl rounded-b-[36px] rounded-t-[36px] border border-white/60 bg-white/35 backdrop-blur-xl shadow-[0_15px_50px_rgba(70,35,55,0.08)] px-7 py-14 md:px-12 md:py-16 text-center">
 
         {/* THANK YOU */}
-        <h2 className="fade-up fade-delay-2 mt-10 font-ltsip text-[30px] md:text-[36px] tracking-[0.06em] text-[#661321]">
-          Terima Kasih
-        </h2>
-
-        <p className="fade-up fade-delay-3 mt-5 max-w-[340px] mx-auto text-[13px] leading-[2] font-light text-[#665D5B]">
+        <p className="font-light text-[13px] md:text-[14px] leading-[2] tracking-wide text-[#665D5B]">
           Merupakan suatu kebahagiaan bagi kami apabila
           Bapak/Ibu/Saudara/i berkenan hadir dan memberikan
           doa restu untuk pernikahan kami.
         </p>
 
+        {/* DECORATIVE STAR */}
+        <div className="my-9 text-[#B67A7D] text-xl">
+          ✦
+        </div>
+
+        {/* CLOSING TITLE */}
+        <h2 className="font-light text-[13px] md:text-[14px] tracking-[0.35em] text-[#51464A]">
+          Terima Kasih
+        </h2>
+
         {/* NAMES */}
-        <p className="fade-up fade-delay-4 mt-9 font-ltsip text-[28px] md:text-[32px] italic tracking-[0.04em] text-[#B67A7D]">
+        <p className="mt-7 font-ltsip text-[32px] md:text-[40px] italic tracking-[0.04em] text-[#661321]">
           Rizky &amp; Gresya
         </p>
 
-        <p className="fade-up fade-delay-4 mt-3 text-[9px] tracking-[0.35em] text-[#697551]">
-          12 &amp; 20 DESEMBER 2026
+        {/* DATE */}
+        <p className="mt-7 text-[11px] md:text-[12px] tracking-[0.35em] text-[#697551]">
+          12 · 20 · 12 · 2026
         </p>
 
       </div>
+
+      {/* FOOTER BRAND */}
+      <div className="relative z-20 mt-auto pt-16 pb-12 text-center">
+
+        <p className="text-[9px] md:text-[10px] tracking-[0.4em] text-[#51464A]">
+          DIBUAT OLEH
+        </p>
+
+        <div className="mt-4 inline-flex items-center justify-center rounded-full border border-white/70 bg-white/45 backdrop-blur-xl shadow-[0_5px_25px_rgba(70,35,55,0.08)] px-12 py-4">
+          <span className="text-[12px] tracking-[0.35em] text-[#661321]">
+            duajemari
+          </span>
+        </div>
+
+      </div>
+
+      {/* BOTTOM FLOWERS */}
+      <div className="absolute bottom-0 left-0 z-10 w-full pointer-events-none">
+        <img
+          src="/rizky-gresya/bottom-flo.gif"
+          alt=""
+          className="block w-full h-auto object-contain object-bottom"
+        />
+      </div>
+
     </section>
   )
 }
