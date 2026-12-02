@@ -1,127 +1,69 @@
+
 "use client"
 
-export default function Closing(){
+import { useEffect, useRef } from "react"
 
-return(
+export default function Closing() {
+  const sectionRef = useRef<HTMLElement>(null)
 
-<section className="fade-up px-6 py-20 text-center mt-16">
+  useEffect(() => {
+    const section = sectionRef.current
+    if (!section) return
 
-<div className="
-mx-auto
-max-w-3xl
-rounded-[32px]
-border border-white/55
-bg-white/40
-px-10 py-14
-backdrop-blur-md
-shadow-[0_10px_50px_rgba(0,0,0,0.05)]
-">
+    const elements = section.querySelectorAll(".fade-up")
 
-{/* FOTO MEMPELAI */}
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("show")
+            observer.unobserve(entry.target)
+          }
+        })
+      },
+      { threshold: 0.15 }
+    )
 
-<div className="fade-up fade-delay-1 mb-10 flex justify-center">
+    elements.forEach((element) => observer.observe(element))
 
-<img
-src="public/rizky-gresya/gallery%20(8).jpeg"
-alt="Rizky-Gresya"
-className="
-w-[160px]
-h-[160px]
-md:w-[190px]
-md:h-[190px]
-object-cover
-rounded-[28px]
-border border-white/60
-shadow-[0_15px_40px_rgba(0,0,0,0.12)]
-"
-/>
+    return () => observer.disconnect()
+  }, [])
 
-</div>
+  return (
+    <section
+      ref={sectionRef}
+      className="w-full bg-[#F4EFEA] px-6 py-20 md:py-28"
+    >
+      <div className="max-w-xl mx-auto text-center">
 
+        {/* PHOTO */}
+        <img
+          src="/rizky-gresya/gallery%20(8).jpeg"
+          alt="Rizky dan Gresya"
+          className="fade-up w-full max-w-[300px] aspect-[4/5] mx-auto rounded-2xl object-cover shadow-lg"
+        />
 
-{/* TEXT */}
+        {/* THANK YOU */}
+        <h2 className="fade-up fade-delay-2 mt-10 font-ltsip text-[30px] md:text-[36px] tracking-[0.06em] text-[#661321]">
+          Terima Kasih
+        </h2>
 
-<p className="
-fade-up
-fade-delay-2
-text-[12px]
-md:text-[16px]
-leading-[2.25]
-tracking-[0.02em]
-text-[#3A3A3A]
-font-light
-">
+        <p className="fade-up fade-delay-3 mt-5 max-w-[340px] mx-auto text-[13px] leading-[2] font-light text-[#665D5B]">
+          Merupakan suatu kebahagiaan bagi kami apabila
+          Bapak/Ibu/Saudara/i berkenan hadir dan memberikan
+          doa restu untuk pernikahan kami.
+        </p>
 
-Merupakan suatu kehormatan dan kebahagiaan bagi kami
-apabila Bapak/Ibu/Saudara/i berkenan hadir
-untuk memberikan doa restu kepada kami.
+        {/* NAMES */}
+        <p className="fade-up fade-delay-4 mt-9 font-ltsip text-[28px] md:text-[32px] italic tracking-[0.04em] text-[#B67A7D]">
+          Rizky &amp; Gresya
+        </p>
 
-</p>
+        <p className="fade-up fade-delay-4 mt-3 text-[9px] tracking-[0.35em] text-[#697551]">
+          12 &amp; 20 DESEMBER 2026
+        </p>
 
-
-{/* DIVIDER */}
-
-<div className="flex items-center justify-center gap-4 my-8">
-
-<div className="w-16 h-[1px] bg-neutral-300"></div>
-
-<span className="text-neutral-400 text-sm">✦</span>
-
-<div className="w-16 h-[1px] bg-neutral-300"></div>
-
-</div>
-
-
-{/* THANK YOU */}
-
-<p className="
-fade-up
-fade-delay-3
-text-[13px]
-tracking-[0.2em]
-text-[#3A3A3A]
-mb-3
-">
-Terima Kasih
-</p>
-
-
-{/* NAMA MEMPELAI */}
-
-<h3 className="
-fade-up
-fade-delay-4
-font-royalti
-text-[36px]
-text-[#3f4d58]
-tracking-[-0.01em]
-">
-
-Rizky
-<span className="mx-3 text-[24px] text-neutral-400">
-&
-</span>
-Gresya
-</h3>
-
-
-{/* DATE */}
-
-<p className="
-fade-up
-fade-delay-5
-mt-3
-text-[12px]
-tracking-[0.25em]
-text-[#3A3A3A]
-">
-12 • 12 • 2026
-</p>
-
-</div>
-
-</section>
-
-)
-
+      </div>
+    </section>
+  )
 }
