@@ -119,7 +119,7 @@ DIBUAT OLEH
 </p>
 
 <a
-href="https://duajemari.vercel.app"
+href="https://duajemari.com"
 target="_blank"
 rel="noreferrer"
 className="
