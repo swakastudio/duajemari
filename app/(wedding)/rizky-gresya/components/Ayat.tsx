@@ -52,11 +52,11 @@ export default function Ayat() {
           MATIUS 19 : 6
         </p>
 
-        <div className="fade-up fade-delay-5 flex items-center justify-center gap-4 mt-5">
-          <span className="w-10 h-[1px] bg-[#B67A7D]/70" />
-          <span className="text-[#B67A7D] text-base">✦</span>
-          <span className="w-10 h-[1px] bg-[#B67A7D]/70" />
-        </div>
+          {/* DIVIDER */}
+          <div className="relative w-32 h-[2px] mx-auto mt-6 mb-9 overflow-hidden">
+            <div className="absolute inset-0 bg-gradient-to-r from-transparent via-[#B67A7D] to-transparent" />
+            <div className="absolute inset-0 animate-dividerShine bg-gradient-to-r from-transparent via-white to-transparent" />
+          </div>
 
       </div>
     </section>
