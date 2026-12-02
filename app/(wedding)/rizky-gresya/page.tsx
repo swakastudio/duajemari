@@ -1,17 +1,51 @@
 
 "use client"
 
-import WeddingCover from "./components/WeddingCover"
-import WeddingLoader from "./components/WeddingLoader"
+import Ayat from "../components/Ayat"
+import LoveStory from "../components/LoveStory"
+import BrideGroom from "../components/BrideGroom"
+import MenghitungHari from "../components/MenghitungHari"
+import HariBahagia from "../components/HariBahagia"
+import Galeri from "../components/Galeri"
+import WeddingEnvelope from "../components/WeddingEnvelope"
+import GuestWish from "../components/GuestWish"
+import Closing from "../components/Closing"
 
-
-export default function Page() {
-  const guest = "Tamu Undangan"
-
+export default function InvitationPage() {
   return (
-    <main className="fixed inset-0 w-full h-[100dvh] overflow-hidden overscroll-none">
-      <WeddingLoader />
-      <WeddingCover guest={guest} />
+    <main className="relative w-full overflow-x-hidden bg-[#F4EFEA]">
+
+      {/* AYAT - TANPA BACKGROUND ILUSTRASI */}
+      <Ayat />
+
+      {/* AREA BACKGROUND UTAMA */}
+      <div className="relative isolate w-full">
+
+        {/* BACKGROUND IMAGE */}
+        <div className="absolute inset-0 z-0 pointer-events-none">
+          <img
+            src="/rizky-gresya/rg-invitation-bg.jpg"
+            alt=""
+            className="absolute inset-0 w-full h-full object-fill"
+          />
+
+          {/* Overlay agar teks tetap terbaca */}
+          <div className="absolute inset-0 bg-white/25" />
+        </div>
+
+        {/* KONTEN UNDANGAN */}
+        <div className="relative z-10 w-full">
+          <LoveStory />
+          <BrideGroom />
+          <MenghitungHari />
+          <HariBahagia />
+          <Galeri />
+          <WeddingEnvelope />
+          <GuestWish slug="rizky-gresya" />
+          <Closing />
+        </div>
+
+      </div>
     </main>
   )
 }
