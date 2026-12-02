@@ -3,6 +3,7 @@
 
 import { useEffect, useRef } from "react"
 import Ayat from "../components/Ayat"
+import LoveStory from "../components/LoveStory"
 import BrideGroom from "../components/BrideGroom"
 import MenghitungHari from "../components/MenghitungHari"
 import HariBahagia from "../components/HariBahagia"
@@ -67,6 +68,8 @@ export default function InvitationPage() {
       <div className="relative z-10 w-full pt-0">
 
         <Ayat />
+
+        <LoveStory />
 
         <BrideGroom />
 
