@@ -35,7 +35,7 @@ export default function LoveStory() {
     </h2>
 
     <img
-      src="/rizky-gresya/love-story.jpg"
+      src="/rizky-gresya/love-story.jpeg"
       alt="Rizky dan Gresya"
       className="mx-auto mb-10 h-[250px] w-[250px] rounded-2xl object-cover shadow-lg"
     />
