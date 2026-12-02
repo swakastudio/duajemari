@@ -133,7 +133,7 @@ export default function HariBahagia() {
           </div>
 
           {/* BOTTOM FLOWER GIF */}
-          <div className="absolute bottom-[-50] left-1/2 -translate-x-1/2 w-screen pointer-events-none z-20">
+          <div className="absolute bottom-[-85] left-1/2 -translate-x-1/2 w-screen pointer-events-none z-20">
             <img
               src="/rizky-gresya/flower-center.gif"
               alt=""
