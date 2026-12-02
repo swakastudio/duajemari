@@ -32,7 +32,7 @@ export default function LoveStory() {
   return (
     <section
       ref={sectionRef}
-      className="relative w-full bg-[#F4EFEA] px-6 py-16 md:py-24 overflow-hidden"
+      className="relative w-full bg-[#F4EFEA] px-6 pt-5 pb-16 md:pt-8 md:pb-20 overflow-hidden"
     >
       <div className="max-w-2xl mx-auto">
 
