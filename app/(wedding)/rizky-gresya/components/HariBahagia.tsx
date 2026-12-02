@@ -57,16 +57,7 @@ export default function HariBahagia() {
     >
       <div className="relative z-10 max-w-4xl mx-auto text-center">
 
-        {/* TITLE */}
-        <h2 className="fade-up fade-delay-2 font-ltsip text-[24px] md:text-[30px] tracking-[0.08em] text-[#661321]">
-          Hari Bahagia
-        </h2>
 
-        {/* DIVIDER */}
-        <div className="fade-up fade-delay-3 relative w-36 h-[1px] mx-auto mt-5 mb-9 overflow-hidden">
-          <div className="absolute inset-0 bg-gradient-to-r from-transparent via-[#B67A7D] to-transparent opacity-80" />
-          <div className="absolute inset-0 animate-dividerShine bg-gradient-to-r from-transparent via-white to-transparent opacity-90" />
-        </div>
 
         {/* SINGLE EVENT CARD */}
         <div className="fade-up fade-delay-4 relative max-w-3xl mx-auto rounded-[28px] bg-white/45 backdrop-blur-xl border border-white/75 shadow-[0_15px_45px_rgba(70,35,55,0.08)] px-6 py-9 md:px-10 md:py-12">
@@ -84,12 +75,16 @@ export default function HariBahagia() {
                 `}
               >
 
-                {/* ORNAMENT */}
-                <div className="flex items-center justify-center gap-3 mb-5">
-                  <span className="w-9 h-[1px] bg-[#B67A7D]/70" />
-                  <span className="text-[#B67A7D] text-sm">✦</span>
-                  <span className="w-9 h-[1px] bg-[#B67A7D]/70" />
-                </div>
+        {/* TITLE */}
+        <h2 className="fade-up fade-delay-2 font-ltsip text-[24px] md:text-[30px] tracking-[0.08em] text-[#661321]">
+          Hari Bahagia
+        </h2>
+
+        {/* DIVIDER */}
+        <div className="fade-up fade-delay-3 relative w-36 h-[1px] mx-auto mt-5 mb-9 overflow-hidden">
+          <div className="absolute inset-0 bg-gradient-to-r from-transparent via-[#B67A7D] to-transparent opacity-80" />
+          <div className="absolute inset-0 animate-dividerShine bg-gradient-to-r from-transparent via-white to-transparent opacity-90" />
+        </div>
 
                 {/* EVENT TYPE */}
                 <p className="text-[10px] tracking-[0.3em] text-[#697551] mb-4">
