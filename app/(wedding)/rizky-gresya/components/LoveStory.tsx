@@ -42,15 +42,21 @@ export default function LoveStory() {
           className="w-[220px] h-[220px] md:w-[280px] md:h-[280px] mx-auto rounded-2xl object-cover shadow-lg"
         />
 
-        <p className="mt-7 text-[13px] md:text-[14px] leading-[2] text-[#51464A] font-light">
-          Berawal dari pertemuan sederhana di media sosial, dua hati dengan keyakinan
-          yang berbeda dipertemukan tanpa pernah direncanakan. Perjalanan cinta kami
-          tidak selalu mudah, penuh perbedaan, perjuangan, dan doa. Hingga akhirnya,
-          cinta membawa kami pada satu pilihan dan keyakinan yang sama. Kini,
-          bukan lagi tentang dua agama yang berbeda, melainkan dua hati
-          yang siap melangkah bersama dalam satu iman,
-          satu cinta, dan satu tujuan selamanya. ❤️
-        </p>
+        <p className="mt-7 text-[13px] md:text-[14px] leading-[2] tracking-[0.015em] text-[#51464A] font-light text-center max-w-lg mx-auto">
+  Berawal dari pertemuan sederhana di media sosial,
+  dua hati dengan keyakinan yang berbeda dipertemukan
+  tanpa pernah direncanakan.
+
+  Perjalanan cinta kami tidak selalu mudah, penuh
+  perbedaan, perjuangan, dan doa. Hingga akhirnya,
+  cinta membawa kami pada satu pilihan dan keyakinan
+  yang sama.
+
+  Kini, bukan lagi tentang dua agama yang berbeda,
+  melainkan dua hati yang siap melangkah bersama
+  dalam satu iman, satu cinta, dan satu tujuan
+  selamanya. ❤️
+</p>
 
         <p className="font-ltsip italic text-[20px] text-[#B67A7D] mt-6">
           Rizky & Gresya
