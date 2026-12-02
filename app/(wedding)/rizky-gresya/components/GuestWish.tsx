@@ -313,7 +313,7 @@ export default function GuestWish({ slug }: { slug: string }) {
 
             {!fetching && wishes.length === 0 && (
               <p className="text-center text-sm text-[#8B7D7D] py-10">
-                Belum ada ucapan. Jadilah yang pertama memberikan doa ✦
+                Belum ada ucapan. Jadilah yang pertama memberikan doa
               </p>
             )}
 
