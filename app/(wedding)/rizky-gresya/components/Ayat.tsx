@@ -38,10 +38,6 @@ export default function Ayat() {
     >
       <div className="max-w-xl mx-auto text-center">
 
-        <p className="fade-up fade-delay-1 text-[10px] tracking-[0.35em] text-[#697551] mb-5">
-          HOLY BIBLE
-        </p>
-
         <h2 className="fade-up fade-delay-2 font-ltsip text-2xl md:text-3xl tracking-wider text-[#661321] mb-5">
           Firman Tuhan
         </h2>
