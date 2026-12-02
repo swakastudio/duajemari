@@ -5,30 +5,40 @@ import { useEffect, useRef, useState } from "react"
 
 export default function MusicPlayer() {
   const audioRef = useRef<HTMLAudioElement>(null)
+  const fadeRef = useRef<ReturnType<typeof setInterval> | null>(null)
   const [playing, setPlaying] = useState(false)
+
+  const clearFade = () => {
+    if (fadeRef.current) {
+      clearInterval(fadeRef.current)
+      fadeRef.current = null
+    }
+  }
 
   const playMusic = async () => {
     const audio = audioRef.current
     if (!audio) return
 
     try {
+      clearFade()
       audio.volume = 0
       await audio.play()
-      setPlaying(true)
 
-      // Smooth fade-in
       let volume = 0
-      const fade = window.setInterval(() => {
+
+      fadeRef.current = setInterval(() => {
         volume = Math.min(volume + 0.05, 0.5)
         audio.volume = volume
 
         if (volume >= 0.5) {
-          window.clearInterval(fade)
+          clearFade()
         }
       }, 100)
-    } catch {
+
+      setPlaying(true)
+    } catch (error) {
+      console.error("Musik gagal diputar:", error)
       setPlaying(false)
-      console.log("Musik tidak dapat diputar")
     }
   }
 
@@ -36,8 +46,9 @@ export default function MusicPlayer() {
     const audio = audioRef.current
     if (!audio) return
 
-    if (playing) {
+    if (!audio.paused) {
       audio.pause()
+      clearFade()
       setPlaying(false)
     } else {
       await playMusic()
@@ -48,18 +59,16 @@ export default function MusicPlayer() {
     const audio = audioRef.current
     if (!audio) return
 
-    const handleEnded = () => setPlaying(false)
-    const handlePause = () => setPlaying(false)
     const handlePlay = () => setPlaying(true)
+    const handlePause = () => setPlaying(false)
 
-    audio.addEventListener("ended", handleEnded)
-    audio.addEventListener("pause", handlePause)
     audio.addEventListener("play", handlePlay)
+    audio.addEventListener("pause", handlePause)
 
     return () => {
-      audio.removeEventListener("ended", handleEnded)
-      audio.removeEventListener("pause", handlePause)
       audio.removeEventListener("play", handlePlay)
+      audio.removeEventListener("pause", handlePause)
+      clearFade()
     }
   }, [])
 
@@ -69,13 +78,9 @@ export default function MusicPlayer() {
       <audio
         ref={audioRef}
         loop
-        preload="auto"
-      >
-        <source
-          src="/rizky-gresya/music-piano.mp3"
-          type="audio/mpeg"
-        />
-      </audio>
+        preload="none"
+        src="https://cbyxqboicllitkgnurek.supabase.co/storage/v1/object/public/wedding-assets/background-music.mp3"
+      />
 
       <button
         onClick={toggleMusic}
