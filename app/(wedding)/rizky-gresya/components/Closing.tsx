@@ -110,46 +110,45 @@ export default function Closing() {
 
     
 
-{/* FOOTER */}
+      {/* FOOTER */}
+      <footer className="relative z-20 text-center py-16 mt-16">
 
-<footer className="relative text-center py-16 mt-16">
+        <p className="fade-up fade-delay-1 text-[12px] tracking-[0.18em] text-[#FEFEFE]">
+          DIBUAT OLEH
+        </p>
 
-<p className="fade-up fade-delay-1 text-[12px] tracking-[0.18em] text-[#FEFEFE] z-10 relative">
-DIBUAT OLEH
-</p>
+        <a
+          href="https://duajemari.com"
+          target="_blank"
+          rel="noreferrer"
+          className="
+            fade-up
+            fade-delay-2
+            relative
+            z-10
+            mt-4
+            inline-flex
+            items-center
+            justify-center
+            px-7
+            py-[8px]
+            rounded-full
+            bg-white/45
+            backdrop-blur-md
+            border border-white/75
+            text-[11px]
+            tracking-[0.35em]
+            text-neutral-700
+            transition
+            duration-500
+            hover:-translate-y-[2px]
+            hover:shadow-lg
+          "
+        >
+          duajemari
+        </a>
 
-<a
-href="https://duajemari.com"
-target="_blank"
-rel="noreferrer"
-className="
-fade-up
-fade-delay-2
-relative
-z-10
-mt-4
-inline-flex
-items-center
-justify-center
-px-7
-py-[8px]
-rounded-full
-bg-white/45
-backdrop-blur-md
-border border-white/75
-text-[11px]
-tracking-[0.35em]
-text-neutral-700
-transition
-duration-500
-hover:-translate-y-[2px]
-hover:shadow-lg
-"
->
-duajemari
-</a>
-
-
+      </footer>
 
       {/* BOTTOM FLOWER GIF */}
       <div className="absolute bottom-0 left-0 z-10 w-full pointer-events-none">
@@ -163,3 +162,4 @@ duajemari
     </section>
   )
 }
+
