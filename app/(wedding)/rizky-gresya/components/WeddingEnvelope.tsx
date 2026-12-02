@@ -276,11 +276,6 @@ export default function WeddingEnvelope() {
     >
       <div className="max-w-4xl mx-auto text-center">
 
-        {/* LABEL */}
-        <p className="fade-up fade-delay-1 text-[10px] tracking-[0.35em] text-[#697551] mb-4">
-          A TOKEN OF LOVE
-        </p>
-
         {/* TITLE */}
         <h2 className="fade-up fade-delay-2 font-ltsip text-[24px] md:text-[30px] tracking-[0.08em] text-[#661321]">
           Amplop Digital
@@ -442,13 +437,6 @@ export default function WeddingEnvelope() {
             </div>
           )}
 
-        </div>
-
-        {/* ORNAMENT */}
-        <div className="fade-up fade-delay-5 flex items-center justify-center gap-4 mt-8">
-          <span className="w-10 h-[1px] bg-[#B67A7D]/70" />
-          <span className="text-[#B67A7D] text-base">✦</span>
-          <span className="w-10 h-[1px] bg-[#B67A7D]/70" />
         </div>
 
       </div>
