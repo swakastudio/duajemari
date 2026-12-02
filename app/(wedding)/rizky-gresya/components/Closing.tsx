@@ -109,25 +109,44 @@ export default function Closing() {
       </div>
 
     
-{/* DUAJEMARI BRAND FOOTER */}
-<div className="fade-up relative z-20 mt-20 text-center">
 
-  <p className="text-[9px] tracking-[0.4em] text-[#51464A]">
+{/* DUAJEMARI BRAND FOOTER */}
+<div className="fade-up relative z-20 mt-20 mb-0 text-center">
+
+  {/* LABEL */}
+  <p className="text-[10px] md:text-[11px] tracking-[0.4em] font-light text-[#F4EFEA]">
     DIBUAT OLEH
   </p>
 
+  {/* GLASS MORPH BRAND */}
   <a
     href="https://www.duajemari.com"
     target="_blank"
     rel="noreferrer"
-    className="mt-4 inline-flex items-center justify-center rounded-full border border-white/70 bg-white/45 backdrop-blur-xl shadow-[0_5px_25px_rgba(70,35,55,0.08)] px-12 py-4 transition duration-300 hover:bg-white/60 hover:-translate-y-1"
+    className="
+      mt-7
+      inline-flex
+      min-w-[230px]
+      items-center
+      justify-center
+      rounded-full
+      border border-white/70
+      bg-[#F4E9C5]/75
+      backdrop-blur-xl
+      shadow-[0_5px_25px_rgba(70,35,55,0.12)]
+      px-12 py-4
+      transition duration-300
+      hover:bg-[#F4E9C5]/90
+      hover:-translate-y-1
+    "
   >
-    <span className="text-[12px] tracking-[0.35em] text-[#661321]">
+    <span className="text-[12px] tracking-[0.35em] text-[#51464A]">
       duajemari
     </span>
   </a>
 
 </div>
+
 
 
       {/* BOTTOM FLOWER GIF */}
