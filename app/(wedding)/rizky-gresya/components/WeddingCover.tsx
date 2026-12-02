@@ -38,16 +38,18 @@ setTimeout(() => setShowFlower(true), 8300),
     return () => timers.forEach(clearTimeout)
   }, [])
 
-  const openInvitation = () => {
-    if (opening) return
+ const openInvitation = () => {
+  if (opening) return
 
-    localStorage.setItem("playMusic", "true")
-    setOpening(true)
+  // Mulai musik dari interaksi klik tamu
+  window.dispatchEvent(new Event("wedding:open"))
 
-    setTimeout(() => {
-      router.push("/rizky-gresya/invitation")
-    }, 1400)
-  }
+  setOpening(true)
+
+  setTimeout(() => {
+    router.push("/rizky-gresya/invitation")
+  }, 1400)
+}
 
   return (
     <section
