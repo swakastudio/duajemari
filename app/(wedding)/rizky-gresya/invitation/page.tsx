@@ -7,6 +7,7 @@ import BrideGroom from "../components/BrideGroom"
 import MenghitungHari from "../components/MenghitungHari"
 import HariBahagia from "../components/HariBahagia"
 import Galeri from "../components/Galeri"
+import VideoSection from "../components/VideoSection"
 import WeddingEnvelope from "../components/WeddingEnvelope"
 import GuestWish from "../components/GuestWish"
 import Closing from "../components/Closing"
@@ -57,6 +58,8 @@ export default function InvitationPage() {
           <HariBahagia />
 
           <Galeri />
+
+          <VideoSection />
 
           <WeddingEnvelope />
 
