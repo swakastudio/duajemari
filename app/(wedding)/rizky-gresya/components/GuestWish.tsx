@@ -175,10 +175,6 @@ export default function GuestWish({ slug }: { slug: string }) {
         {/* TITLE */}
         <div className="text-center mb-10">
 
-          <p className="wish-reveal text-[10px] tracking-[0.35em] text-[#697551] mb-4">
-            WARM WISHES
-          </p>
-
           <h2 className="wish-reveal font-ltsip text-[24px] md:text-[30px] tracking-[0.08em] text-[#661321]">
             Ucapan & Doa
           </h2>
