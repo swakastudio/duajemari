@@ -178,11 +178,6 @@ export default function MenghitungHari() {
 
           </div>
 
-          {/* DATE */}
-          <p className="fade-up fade-delay-6 mt-8 text-[10px] md:text-[12px] tracking-[0.3em] text-[#697551]">
-            12 DESEMBER 2026
-          </p>
-
           {/* ORNAMENT */}
           <div className="fade-up fade-delay-7 flex items-center justify-center gap-4 mt-5">
             <span className="w-10 h-[1px] bg-[#B67A7D]/70" />
