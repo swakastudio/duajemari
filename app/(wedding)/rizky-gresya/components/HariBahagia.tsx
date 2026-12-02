@@ -57,11 +57,6 @@ export default function HariBahagia() {
     >
       <div className="relative z-10 max-w-4xl mx-auto text-center">
 
-        {/* LABEL */}
-        <p className="fade-up fade-delay-1 text-[10px] tracking-[0.35em] text-[#697551] mb-4">
-          SAVE THE DATE
-        </p>
-
         {/* TITLE */}
         <h2 className="fade-up fade-delay-2 font-ltsip text-[24px] md:text-[30px] tracking-[0.08em] text-[#661321]">
           Hari Bahagia
