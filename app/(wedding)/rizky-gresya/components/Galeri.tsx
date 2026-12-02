@@ -58,11 +58,6 @@ export default function Galeri() {
     >
       <div className="max-w-3xl mx-auto text-center">
 
-        {/* LABEL */}
-        <p className="fade-up fade-delay-1 text-[10px] tracking-[0.35em] text-[#697551] mb-4">
-          OUR MEMORIES
-        </p>
-
         {/* TITLE */}
         <h2 className="fade-up fade-delay-2 font-ltsip text-[25px] md:text-[32px] tracking-[0.08em] text-[#661321]">
           Galeri
@@ -137,11 +132,6 @@ export default function Galeri() {
           </div>
 
         </div>
-
-        {/* CLOSING */}
-        <p className="fade-up fade-delay-6 text-[10px] tracking-[0.3em] text-[#697551] mt-5">
-          RIZKY & GRESYA
-        </p>
 
         <div className="fade-up fade-delay-7 flex items-center justify-center gap-4 mt-5">
           <span className="w-10 h-[1px] bg-[#B67A7D]/70" />
