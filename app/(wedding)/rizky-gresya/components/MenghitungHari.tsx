@@ -12,7 +12,7 @@ export default function MenghitungHari() {
 
   // DURASI GIF DALAM MILIDETIK
   // Sesuaikan dengan durasi satu putaran GIF aslimu.
-  const FLOWER_DURATION = 12000
+  const FLOWER_DURATION = 10000
 
   const targetDate = new Date("2026-12-12T16:00:00+07:00").getTime()
 
