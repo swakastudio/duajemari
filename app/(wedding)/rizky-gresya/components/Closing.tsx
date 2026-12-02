@@ -112,7 +112,7 @@ export default function Closing() {
 
 
 {/* DUAJEMARI BRAND - OVER FLOWERS */}
-<footer className="absolute bottom-[65px] left-1/2 -translate-x-1/2 z-30 w-full text-center pointer-events-none">
+<footer className="absolute bottom-[25px] left-1/2 -translate-x-1/2 z-30 w-full text-center pointer-events-none">
 
   <p className="fade-up fade-delay-1 text-[10px] tracking-[0.4em] text-white drop-shadow-md">
     DIBUAT OLEH
@@ -123,26 +123,26 @@ export default function Closing() {
     target="_blank"
     rel="noreferrer"
     className="
-      fade-up
-      fade-delay-2
-      pointer-events-auto
-      mt-4
-      inline-flex
-      items-center
-      justify-center
-      min-w-[230px]
-      rounded-full
-      border border-white/75
-      bg-[#F4E9C5]/80
-      backdrop-blur-xl
-      shadow-[0_5px_25px_rgba(70,35,55,0.15)]
-      px-10 py-4
-      text-[12px]
-      tracking-[0.35em]
-      text-[#51464A]
-      transition duration-500
-      hover:-translate-y-1
-    "
+  fade-up
+  fade-delay-2
+  pointer-events-auto
+  mt-3
+  inline-flex
+  items-center
+  justify-center
+  min-w-[190px]
+  rounded-full
+  border border-white/75
+  bg-[#F4E9C5]/80
+  backdrop-blur-xl
+  shadow-[0_5px_25px_rgba(70,35,55,0.15)]
+  px-8 py-3
+  text-[10px]
+  tracking-[0.3em]
+  text-[#51464A]
+  transition duration-500
+  hover:-translate-y-1
+"
   >
     duajemari
   </a>
