@@ -34,7 +34,7 @@ export default function Ayat() {
   return (
     <section
       ref={sectionRef}
-      className="relative w-full bg-[#F4EFEA] px-6 py-12 md:py-20 overflow-hidden"
+      className="relative w-full bg-[#F4EFEA] px-6 pt-12 pb-3 md:pt-20 md:pb-5 overflow-hidden"
     >
       <div className="max-w-xl mx-auto text-center">
 
@@ -53,7 +53,7 @@ export default function Ayat() {
         </p>
 
           {/* DIVIDER */}
-          <div className="relative w-32 h-[2px] mx-auto mt-6 mb-9 overflow-hidden">
+          className="relative w-32 h-[2px] mx-auto mt-6 mb-2 overflow-hidden"
             <div className="absolute inset-0 bg-gradient-to-r from-transparent via-[#B67A7D] to-transparent" />
             <div className="absolute inset-0 animate-dividerShine bg-gradient-to-r from-transparent via-white to-transparent" />
           </div>
