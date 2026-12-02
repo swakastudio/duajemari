@@ -62,9 +62,37 @@ useEffect(() => {
   const handlePlay = () => setPlaying(true)
   const handlePause = () => setPlaying(false)
 
-  const handleInvitationOpen = () => {
-    playMusic()
+ const handleInvitationOpen = async () => {
+  console.log("EVENT WEDDING OPEN DITERIMA")
+
+  const audio = audioRef.current
+  if (!audio) {
+    console.log("AUDIO ELEMENT TIDAK DITEMUKAN")
+    return
   }
+
+  console.log("Mencoba memutar audio...")
+
+  try {
+    audio.volume = 0
+    await audio.play()
+    console.log("MUSIK BERHASIL DIPUTAR")
+
+    let volume = 0
+    clearFade()
+
+    fadeRef.current = setInterval(() => {
+      volume = Math.min(volume + 0.05, 0.5)
+      audio.volume = volume
+
+      if (volume >= 0.5) clearFade()
+    }, 100)
+
+    setPlaying(true)
+  } catch (error) {
+    console.error("AUTOPLAY GAGAL:", error)
+  }
+}
 
   audio.addEventListener("play", handlePlay)
   audio.addEventListener("pause", handlePause)
