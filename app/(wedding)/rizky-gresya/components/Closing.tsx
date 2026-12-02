@@ -93,22 +93,27 @@ export default function Closing() {
           <div className="absolute inset-0 animate-dividerShine bg-gradient-to-r from-transparent via-white to-transparent" />
         </div>
 
-        {/* COUPLE NAMES */}
-        <div className="fade-up fade-delay-4 mt-12">
+      
+{/* COUPLE NAMES */}
+<div className="fade-up fade-delay-4 mt-12">
 
-          <h3 className="font-ltsip italic text-[24px] md:text-[42px] tracking-[0.03em] text-[#661321]">
-            Rizky &amp; Gresya
-          </h3>
+  <h3 className="
+    font-royalti
+    text-[40px] md:text-[48px]
+    leading-[1.2]
+    tracking-[0.02em]
+    text-[#661321]
+    mt-5
+  ">
+    Rizky &amp; Gresya
+  </h3>
 
-          <p className="mt-5 text-[10px] tracking-[0.35em] text-[#697551]">
-            12 &amp; 20 DECEMBER 2026
-          </p>
+  <p className="mt-5 text-[10px] tracking-[0.35em] text-[#697551]">
+    12 &amp; 20 DECEMBER 2026
+  </p>
 
-        </div>
-
-      </div>
-
-    
+</div>
+  
 
 
 {/* DUAJEMARI BRAND - OVER FLOWERS */}
