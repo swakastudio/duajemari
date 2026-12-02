@@ -1,16 +1,18 @@
 
+
 "use client"
 
-import Ayat from "./components/Ayat"
-import LoveStory from "./components/LoveStory"
-import BrideGroom from "./components/BrideGroom"
-import MenghitungHari from "./components/MenghitungHari"
-import HariBahagia from "./components/HariBahagia"
-import Galeri from "./components/Galeri"
-import WeddingEnvelope from "./components/WeddingEnvelope"
-import GuestWish from "./components/GuestWish"
-import Closing from "./components/Closing"
-import MusicPlayer from "./components/MusicPlayer"
+import Ayat from "../components/Ayat"
+import LoveStory from "../components/LoveStory"
+import BrideGroom from "../components/BrideGroom"
+import MenghitungHari from "../components/MenghitungHari"
+import HariBahagia from "../components/HariBahagia"
+import Galeri from "../components/Galeri"
+import WeddingEnvelope from "../components/WeddingEnvelope"
+import GuestWish from "../components/GuestWish"
+import Closing from "../components/Closing"
+import MusicPlayer from "../components/MusicPlayer"
+
 
 export default function InvitationPage() {
   return (
