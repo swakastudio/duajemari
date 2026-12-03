@@ -113,7 +113,7 @@ useEffect(() => {
         ref={audioRef}
         loop
         preload="none"
-        src="https://cbyxqboicllitkgnurek.supabase.co/storage/v1/object/public/wedding-assets/background-music-1.mp3"
+        src="https://cbyxqboicllitkgnurek.supabase.co/storage/v1/object/public/wedding-assets/background-music-2.mp3"
       />
 
       <button
