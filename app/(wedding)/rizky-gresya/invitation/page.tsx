@@ -11,8 +11,19 @@ import VideoSection from "../components/VideoSection"
 import WeddingEnvelope from "../components/WeddingEnvelope"
 import GuestWish from "../components/GuestWish"
 import Closing from "../components/Closing"
+import { useEffect } from "react"
 
 export default function InvitationPage() {
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      window.dispatchEvent(new Event("wedding:open"))
+    }, 300)
+
+    return () => clearTimeout(timer)
+  }, [])
+
+  return (
+  
   return (
     <main className="relative w-full overflow-x-hidden bg-[#F4EFEA]">
 
