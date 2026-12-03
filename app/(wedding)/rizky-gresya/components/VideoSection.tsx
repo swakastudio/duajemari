@@ -35,20 +35,22 @@ export default function VideoSection() {
           shadow-[0_15px_45px_rgba(102,19,33,0.12)]
         ">
 
-          <video
-            controls
-            muted
-            playsInline
-            preload="metadata"
-            className="
-              block
-              w-full
-              aspect-[9/16]
-              rounded-[17px]
-              object-contain
-              bg-black
-            "
-          >
+       <video
+  controls
+  muted
+  playsInline
+  preload="metadata"
+  controlsList="nofullscreen nodownload noremoteplayback"
+  disablePictureInPicture
+  className="
+    block
+    w-full
+    aspect-[9/16]
+    rounded-[17px]
+    object-contain
+    bg-black
+  "
+>
             <source
               src="https://cbyxqboicllitkgnurek.supabase.co/storage/v1/object/public/wedding-assets/wedding-video.mp4"
               type="video/mp4"
