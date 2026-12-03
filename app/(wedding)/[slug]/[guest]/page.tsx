@@ -2,7 +2,6 @@
 import { notFound } from "next/navigation"
 import type { Metadata } from "next"
 import WeddingCover from "../../rizky-gresya/components/WeddingCover"
-import WeddingLoader from "../../rizky-gresya/components/WeddingLoader"
 
 type PageProps = {
   params: Promise<{
@@ -67,7 +66,6 @@ export default async function GuestPage({ params }: PageProps) {
 
   return (
     <main className="fixed inset-0 w-full h-[100dvh] overflow-hidden overscroll-none">
-      <WeddingLoader />
       <WeddingCover guest={guestName} />
     </main>
   )
