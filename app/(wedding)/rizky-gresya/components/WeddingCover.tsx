@@ -19,24 +19,25 @@ export default function WeddingCover({ guest }: { guest: string }) {
 
   const [opening, setOpening] = useState(false)
 
-  useEffect(() => {
-    const timers = [
-      setTimeout(() => setLogoEntered(true), 100),
-// LOGO INTRO
-setTimeout(() => setLogoVisible(false), 7000),
+useEffect(() => {
+  const timers = [
+    // LOGO INTRO
+    setTimeout(() => setLogoEntered(true), 100),
+    setTimeout(() => setLogoVisible(false), 1800),
 
-// CONTENT SEQUENCE
-setTimeout(() => setShowEyebrow(true), 7700),
-setTimeout(() => setShowNames(true), 8400),
-setTimeout(() => setShowDate(true), 9200),
-setTimeout(() => setShowGuest(true), 10000),
-setTimeout(() => setShowButton(true), 10800),
-      // FLOWER ENTRANCE
-setTimeout(() => setShowFlower(true), 8300),
-    ]
+    // CONTENT SEQUENCE
+    setTimeout(() => setShowEyebrow(true), 2200),
+    setTimeout(() => setShowNames(true), 2700),
+    setTimeout(() => setShowDate(true), 3300),
+    setTimeout(() => setShowGuest(true), 3900),
+    setTimeout(() => setShowButton(true), 4500),
 
-    return () => timers.forEach(clearTimeout)
-  }, [])
+    // FLOWER ENTRANCE
+    setTimeout(() => setShowFlower(true), 3000),
+  ]
+
+  return () => timers.forEach(clearTimeout)
+}, [])
 
  const openInvitation = () => {
   if (opening) return
