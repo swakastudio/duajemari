@@ -37,6 +37,7 @@ export default function VideoSection() {
 
           <video
             controls
+            muted
             playsInline
             preload="metadata"
             className="
