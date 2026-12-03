@@ -20,10 +20,7 @@ export default function InvitationPage() {
     }, 300)
 
     return () => clearTimeout(timer)
-  }, [])
-
-  return (
-  
+  }, [])  
   return (
     <main className="relative w-full overflow-x-hidden bg-[#F4EFEA]">
 
