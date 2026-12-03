@@ -41,9 +41,6 @@ setTimeout(() => setShowFlower(true), 8300),
  const openInvitation = () => {
   if (opening) return
 
-  // Mulai musik dari interaksi klik tamu
-  window.dispatchEvent(new Event("wedding:open"))
-
   setOpening(true)
 
   setTimeout(() => {
